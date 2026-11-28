@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "purpose": "Boundary audit of a personal promissory note indexed in a colonial succession record. Do not promote it to a Company liability, a payment, or a witness to the 24 February 1731 decree.",
+  "entries": [
+    {
+      "id": "personal-note-fontaine-to-brusle-1731",
+      "document": "doc-045",
+      "date": "1731-02-22",
+      "date_basis": "LHC record date and index-card date; not a verified payment date",
+      "instrument_kind": "personal_promissory_note",
+      "claim_direction": "individual_fontaine_to_brusle_as_index_card_describes",
+      "creditor_or_payee": "Sr. Bruslé or order (typed index-card wording)",
+      "party_described_as_owing": "Sr. Fontaine (typed index-card wording)",
+      "amount_reported": {
+        "text": "210 piastres (Spanish money)",
+        "value": 210,
+        "unit": "piastres_spanish_money_index_card_reported_not_converted",
+        "verification": "index_card_only_not_original_transcription"
+      },
+      "amount_verified": false,
+      "payment_verified": false,
+      "legal_liability_verified": false,
+      "corporate_link_to_company": "not_established",
+      "relation_to_doc_024": "not_established; the two-day date proximity is not documentary evidence of connection",
+      "evidence_level": "index_card_transcribed_manuscript_images_examined_not_transcribed",
+      "source_ids": [
+        "src-lcd-fontaine-promissory-note-1731"
+      ],
+      "financial_flow_entry_created": false,
+      "company_liability_entry_created": false
+    }
+  ]
+}
