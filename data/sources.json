@@ -1382,7 +1382,7 @@
     "year": 1916,
     "publisher": "Columbia University Press",
     "url": "https://commons.wikimedia.org/wiki/File:The_commerce_of_Louisiana_during_the_French_r%C3%A9gime,_1699-1763_(IA_commerceoflouisi00millrich).pdf",
-    "locator": "Chapter V, printed pp.122–123: Surrey describes Company paper-note retirement at a 50-percent discount in 1729–1731 and a separate 30 September 1733 Superior Council reduction of old paper; cites ANOM C 13, vol.16, fols.166–177 and Margry, vol.V, pp.654–655. Chapter XIII, printed pp.185–186: commodity prices at the royal storehouse as of 30 March 1735; cites ANOM C 13, vol.20, fols.208–212 and A, vol.23, 30 March 1735. Digitized searchable secondary text examined, not the original ANOM manuscripts; do not equate the 1735 C 13c 1:318 reply with the separate C 13 vol.16 paper-note records without an explicit original cross-reference or convert prices to paid amounts.",
+    "locator": "Chapter V, printed pp.122–123: Surrey describes Company paper-note retirement at a 50-percent discount in 1729–1731 and a separate 30 September 1733 Superior Council reduction of old paper; cites ANOM C 13, vol.16, fols.166–177 and Margry, vol.V, pp.654–655. Chapter XIII, printed pp.185–186: commodity prices at the royal storehouse as of 30 March 1735; cites ANOM C 13, vol.20, fols.208–212 and A, vol.23, 30 March 1735. Digitized searchable secondary text examined, not the original ANOM manuscripts; do not equate the 1735 C 13c 1:318 reply with the separate C 13 vol.16 paper-note records without an explicit original cross-reference or convert prices to paid amounts. Chapter VIII, printed pp.102–107: Spanish piastre circulation and official valuation changes in Louisiana (context only; no conversion applied to the 1731 Fontaine note).",
     "reviewed": true
   },
   {
@@ -1856,6 +1856,17 @@
     "publisher": "Libraires associés, Paris; digital file on Wikimedia Commons",
     "url": "https://commons.wikimedia.org/wiki/File:Recueils_de_reglemens,_edits,_declaration_et_arrets_II.djvu",
     "locator": "Commons file metadata labels II.djvu as Tome II, publication 1745, 373-page DjVu; lists Bibliothèque nationale de France as source and John Carter Brown Library as collection. Wikisource book metadata labels the same II.djvu as Tome I, so the tome designation is unresolved until title pages are checked. No page images or contents were examined. Digital-file metadata only.",
+    "reviewed": true
+  },
+  {
+    "id": "src-lcd-fontaine-promissory-note-1731",
+    "type": "institutional_primary_manuscript_record_with_index_card_and_image_derivatives",
+    "title": "Louisiana Historical Center record 1731-02-22-02: Fontaine promissory note in the succession of Sr. Bruslé",
+    "author": "Louisiana Historical Center / Louisiana Colonial Documents Digitization Project",
+    "year": null,
+    "publisher": "Louisiana State Museum",
+    "url": "https://lacolonialdocs.org/document/2022",
+    "locator": "Record page examined 28 Nov 2026: French Superior Council source field; New Orleans, Province of Louisiana; date 22 Feb 1731; Private Documents, IOU/Promissory Note; record shows three images. Typed English index card #10359 (https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125360.jpg) reads: “Promissory note of Sr. Fontaine for the sum of 210 piastres (Spanish money) to Sr. Bruslé or order, payable on demand.” The handwritten note front and reverse were visually examined as 800x0 derivatives (https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125358.jpg and https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125359.jpg), but handwriting and endorsements were not reliably transcribed. Card transcription only; no payment or corporate connection established.",
     "reviewed": true
   }
 ]

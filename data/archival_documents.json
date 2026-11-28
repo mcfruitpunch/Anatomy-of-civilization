@@ -832,5 +832,23 @@
     "entities": [
       "ent-french-crown"
     ]
+  },
+  {
+    "id": "doc-045",
+    "date": "1731-02-22",
+    "place": "New Orleans, Province of Louisiana (archive record context)",
+    "title": "Fontaine promissory note to Sr. Bruslé, reported as 210 Spanish piastres (index card)",
+    "document_kind": "personal_promissory_note_in_succession_record",
+    "access_level": "index_card_transcribed_manuscript_images_previewed_not_transcribed",
+    "reference": "Louisiana Historical Center, French Superior Council record 1731-02-22-02, https://lacolonialdocs.org/document/2022; typed English index card #10359; manuscript front and reverse image derivatives https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125358.jpg and https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125359.jpg; card image https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125360.jpg.",
+    "established": "The LHC record page dates this three-image private IOU/promissory-note record to 22 February 1731 and places it in the succession of Sr. Bruslé. The typed English card #10359 reports a promissory note by Sr. Fontaine for 210 piastres (Spanish money) payable to Sr. Bruslé or order on demand. The two handwritten images were visually examined, but the original text and endorsements were not reliably transcribed. This is an index-card report of a personal obligation; the Company of the Indies is not identified as a party.",
+    "limitations": "Only the typed index card was transcribed. The handwritten front and reverse images were visually examined but not reliably transcribed; the card's amount and terms have not been verified against the original handwriting. Fontaine and Sr. Bruslé are not fully identified from this record, and no other record has been linked to them by identity. No receipt, discharge, payment, exchange-rate conversion, Company liability, or connection to the separate 24 February 1731 Company-debt decree is established. The note's date is two days before that decree; temporal proximity alone is not evidence of a legal or transaction connection.",
+    "sources": [
+      "src-lcd-fontaine-promissory-note-1731"
+    ],
+    "entities": [
+      "ent-fontaine-note-1731-unresolved",
+      "ent-brusle-note-1731-unresolved"
+    ]
   }
 ]

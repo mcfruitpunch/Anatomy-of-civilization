@@ -999,6 +999,15 @@
           "src-zay-1892-louisiana-card-money-1744-recall",
           "src-surrey-1916-louisiana-card-money-implementation-1735-1746"
         ]
+      },
+      {
+        "label": "A personal promissory note is not automatically a Company liability",
+        "claim": "The LHC index card for 22 February 1731 describes Fontaine's personal note for 210 Spanish piastres payable to Sr. Bruslé or order, preserved in the succession of Sr. Bruslé. The Company is not identified as a party. Its date, two days before the separately catalogued Company-debt decree, does not establish that the decree governed this note or that either party's identity is connected to other Bruslé/Fontaine records.",
+        "status": "supported interpretation",
+        "sources": [
+          "src-lcd-fontaine-promissory-note-1731",
+          "src-surrey-1916-louisiana-commerce-1735"
+        ]
       }
     ],
     "open_questions": [
@@ -1019,7 +1028,8 @@
       "Obtain and transcribe the 19-page ANOM C 13c, 1:318 reply catalogued by HNOC as item 8981 [20 April 1735] concerning a one-half reduction of the Company's outstanding Louisiana debts. Determine debt direction, debt class, author, decision and outcome. Do not equate it with Surrey's distinct 1916 account of Company paper-note reductions citing ANOM C 13, vol.16, fols.166–177.",
       "Compare the 20 April 1735 C 13c, 1:318 reply with the 30 March 1735 A 23:118 commodity ordinance and the 30 September 1733 C 13 vol.16:166 Company-notes correspondence only after reading the original texts; no relationship among these records is currently established.",
       "Consult University of Louisiana at Lafayette Collection 329, reels 539–541, for ANOM C 13c volumes 1–4. Ask the archivist to identify the individual reel/frame for volume 1 folios 41 and 318; the finding aid gives only a three-reel range.",
-      "Obtain and transcribe ANOM COL G1 464/10p. (Archives de la Nouvelle-France item 31196, 14 August 1734); verify the catalogue's description of Company house-advance claims and Salmon's requested half remission, then compare with HNOC item 8981 (20 April 1735, C 13c 1:318) only if the original text supplies a direct link."
+      "Obtain and transcribe ANOM COL G1 464/10p. (Archives de la Nouvelle-France item 31196, 14 August 1734); verify the catalogue's description of Company house-advance claims and Salmon's requested half remission, then compare with HNOC item 8981 (20 April 1735, C 13c 1:318) only if the original text supplies a direct link.",
+      "Obtain legible preservation images and transcribe the handwritten front/reverse of LHC 1731-02-22-02; seek a receipt/discharge in the Bruslé succession. Do not connect the note to the 24 February 1731 Company-debt decree without an explicit cross-reference."
     ],
     "events": [
       "evt-1717-compagnie-occident",
@@ -1035,7 +1045,8 @@
       "evt-1735-company-half-debt-reply",
       "evt-1734-salmon-house-advance-letter",
       "evt-1744-04-27-louisiana-card-money-recall-declaration",
-      "evt-1744-04-30-card-money-order-reported-deferred"
+      "evt-1744-04-30-card-money-order-reported-deferred",
+      "evt-1731-fontaine-brusle-promissory-note"
     ],
     "entities": [
       "ent-french-crown",
@@ -1046,7 +1057,9 @@
       "ent-choctaw-nation",
       "ent-enslaved-africans-french-louisiana",
       "ent-bernard-diron-dartaguiette",
-      "ent-natchez-nation"
+      "ent-natchez-nation",
+      "ent-fontaine-note-1731-unresolved",
+      "ent-brusle-note-1731-unresolved"
     ]
   }
 ]

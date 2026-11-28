@@ -516,5 +516,31 @@
     ],
     "event": "evt-1744-04-30-card-money-order-reported-deferred",
     "case": "retrocession1731"
+  },
+  {
+    "id": "extract-018",
+    "title": "Index card #10359 describes a personal Fontaine-to-Bruslé promissory note for 210 Spanish piastres; manuscript unread",
+    "date": "1731-02-22",
+    "date_role": "archive_record_and_index_card_date_not_payment_date",
+    "place": "New Orleans, Province of Louisiana (archive record context)",
+    "record_kind": "institutional_index_card_summary_of_private_promissory_note",
+    "reading_level": "institutional_index_card_transcription_not_original_manuscript",
+    "language_original": "en",
+    "paraphrase": "The Louisiana Historical Center record 1731-02-22-02 is categorized as a private IOU/promissory note and filed in the succession of Sr. Bruslé. Typed English index card #10359 describes Sr. Fontaine's note for 210 piastres (Spanish money) payable to Sr. Bruslé or order on demand. The handwritten front and reverse image derivatives were visually examined but not reliably transcribed. This establishes what the card reports, not verified original terms, payment, a Company obligation, or any connection to the 24 February 1731 debt decree.",
+    "transcription": "#10359\nYEAR 1731 — FEBRUARY 22\nPromissory note of Sr. Fontaine for the sum of 210 piastres (Spanish money) to Sr. Bruslé or order, payable on demand.",
+    "reported_numbers": [
+      {
+        "value": 210,
+        "unit": "piastres_spanish_money_index_card_reported_not_converted",
+        "meaning": "Index card #10359 reports 210 Spanish piastres in a personal promissory note; the original handwriting was not reliably transcribed and no conversion to livres is made."
+      }
+    ],
+    "limitations": "The typed index card was transcribed; the handwritten note front and reverse were visually examined but not reliably transcribed, and endorsements remain unread. The LHC record date is not evidence of payment date. The card does not prove the note was presented, paid, discharged or legally enforced. Fontaine and Sr. Bruslé remain unresolved identities; no identity links are made to other Bruslé/Fontaine records. The Company of the Indies is not identified as a party, and a corporate connection is not established. Although the note is dated two days before the 24 February 1731 Company-debt decree, date proximity does not establish that the decree governed this personal obligation. Surrey (1916, chapter VIII, pp.102–107) describes changes in Louisiana's official valuation of Spanish piastres, including later adjustments; no exchange rate is applied to this note. The index card is a colonial administrative description and does not preserve perspectives of Indigenous nations or enslaved people; none are identified in this note.",
+    "sources": [
+      "src-lcd-fontaine-promissory-note-1731",
+      "src-surrey-1916-louisiana-commerce-1735"
+    ],
+    "event": "evt-1731-fontaine-brusle-promissory-note",
+    "case": "retrocession1731"
   }
 ]
