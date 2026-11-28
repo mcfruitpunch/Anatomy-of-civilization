@@ -335,3 +335,8 @@ Repository implementation: add three provenance sources, one bounded retrieval/s
 
 
 **PR #60 validation:** One validator regex failed because it expected a shorter label phrase than the source record actually uses. It was corrected to match the exact `Commons metadata labels...` wording; final validation pending.
+
+
+## 28 November 2026 — Personal promissory note, not a Company liability
+
+The Louisiana Historical Center record [1731-02-22-02](https://lacolonialdocs.org/document/2022) includes typed English index card #10359, describing a personal note from Sr. Fontaine to Sr. Bruslé or order for **210 Spanish piastres**, payable on demand. The handwritten front and reverse were visually examined but not reliably transcribed. The card-level description is not proof of payment, discharge, full party identities, or Company liability. Its date is two days before the separately catalogued 24 February 1731 debt decree; temporal proximity is not evidence of connection. See the [dated audit dossier](v1-4-1731-fontaine-brusle-promissory-note-audit-2026-11-28.md). Surrey (1916), chapter VIII, pp.102–107, discusses Spanish piastre circulation and changing official valuations, but no conversion is applied to the card's 210-piastre figure. No financial-flow or Company-liability record was created.
