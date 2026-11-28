@@ -1442,5 +1442,22 @@
     "sources": [
       "src-surrey-1916-louisiana-card-money-implementation-1735-1746"
     ]
+  },
+  {
+    "id": "evt-1731-fontaine-brusle-promissory-note",
+    "date": "1731-02-22",
+    "date_role": "archive_record_and_index_card_date_not_payment_date",
+    "title": "Index card reports a personal Fontaine promissory note to Sr. Bruslé",
+    "summary": "Louisiana Historical Center record 1731-02-22-02 is a private IOU/promissory note filed in the succession of Sr. Bruslé. Typed English card #10359 reports that Sr. Fontaine promised 210 Spanish piastres to Sr. Bruslé or order, payable on demand. The note front and reverse were visually examined but not reliably transcribed. No payment, Company liability, identity resolution, or link to the 24 February 1731 Company-debt decree is established; the two-day proximity is not evidence of connection.",
+    "case": "retrocession1731",
+    "status": "documented",
+    "verification": "reviewed",
+    "sources": [
+      "src-lcd-fontaine-promissory-note-1731"
+    ],
+    "entities": [
+      "ent-fontaine-note-1731-unresolved",
+      "ent-brusle-note-1731-unresolved"
+    ]
   }
 ]
