@@ -925,5 +925,27 @@
       "src-nps-natchez-history"
     ],
     "verification": "reviewed"
+  },
+  {
+    "id": "ent-fontaine-note-1731-unresolved",
+    "type": "person",
+    "name": "Sr. Fontaine (identity unresolved in 1731 note)",
+    "years": "",
+    "description": "Name reported on typed index card #10359 for a personal promissory note dated 22 February 1731. No full identity, genealogy, or link to other Fontaine records is established.",
+    "sources": [
+      "src-lcd-fontaine-promissory-note-1731"
+    ],
+    "verification": "reviewed"
+  },
+  {
+    "id": "ent-brusle-note-1731-unresolved",
+    "type": "person",
+    "name": "Sr. Bruslé (identity unresolved in 1731 note)",
+    "years": "",
+    "description": "Named in the succession heading and as payee in index card #10359 for a 22 February 1731 personal promissory note. Not equated with Antoine Bruslé or another Bruslé from separate records.",
+    "sources": [
+      "src-lcd-fontaine-promissory-note-1731"
+    ],
+    "verification": "reviewed"
   }
 ]
