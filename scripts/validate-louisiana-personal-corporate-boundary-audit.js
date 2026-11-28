@@ -1,0 +1,52 @@
+#!/usr/bin/env node
+// Keep a personal succession promissory note separate from Company liabilities and payment flows.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const load = name => JSON.parse(fs.readFileSync(path.join(__dirname,'..','data',name+'.json'),'utf8'));
+const audit=load('louisiana_personal_corporate_boundary_audit');
+const documents=new Map(load('archival_documents').map(d=>[d.id,d]));
+const sources=new Map(load('sources').map(s=>[s.id,s]));
+const events=new Map(load('events').map(e=>[e.id,e]));
+const cases=new Map(load('cases').map(c=>[c.id,c]));
+const entities=new Map(load('entities').map(e=>[e.id,e]));
+const flows=load('financial_flows');
+const allowedKeys=['id','document','date','date_basis','instrument_kind','claim_direction','creditor_or_payee','party_described_as_owing','amount_reported','amount_verified','payment_verified','legal_liability_verified','corporate_link_to_company','relation_to_doc_024','evidence_level','source_ids','financial_flow_entry_created','company_liability_entry_created'].sort();
+function validate(data){
+ assert.equal(data.version,'1.0');
+ assert(/boundary audit/i.test(data.purpose));
+ assert.equal(data.entries.length,1);
+ const e=data.entries[0];
+ assert.deepEqual(Object.keys(e).sort(),allowedKeys);
+ const d=documents.get(e.document);assert(d,'Unknown document');
+ assert.equal(e.date,d.date);
+ assert.equal(e.instrument_kind,'personal_promissory_note');
+ assert.equal(e.claim_direction,'individual_fontaine_to_brusle_as_index_card_describes');
+ assert.equal(e.creditor_or_payee,'Sr. Bruslé or order (typed index-card wording)');
+ assert.equal(e.party_described_as_owing,'Sr. Fontaine (typed index-card wording)');
+ assert.deepEqual(e.amount_reported,{text:'210 piastres (Spanish money)',value:210,unit:'piastres_spanish_money_index_card_reported_not_converted',verification:'index_card_only_not_original_transcription'});
+ assert.equal(e.amount_verified,false);assert.equal(e.payment_verified,false);assert.equal(e.legal_liability_verified,false);
+ assert.equal(e.corporate_link_to_company,'not_established');
+ assert.match(e.relation_to_doc_024,/not_established/);
+ assert.equal(e.evidence_level,'index_card_transcribed_manuscript_images_examined_not_transcribed');
+ assert.equal(e.financial_flow_entry_created,false);assert.equal(e.company_liability_entry_created,false);
+ assert.deepEqual(e.source_ids,['src-lcd-fontaine-promissory-note-1731']);
+ e.source_ids.forEach(id=>{const s=sources.get(id);assert(s&&s.reviewed===true&&/^https:\/\//.test(s.url||'')&&s.locator,'Source provenance missing '+id);assert(d.sources.includes(id),'Source not attached to document '+id);});
+ assert(d.entities.includes('ent-fontaine-note-1731-unresolved')&&d.entities.includes('ent-brusle-note-1731-unresolved'));
+ const ev=events.get('evt-1731-fontaine-brusle-promissory-note');assert(ev);assert.equal(ev.date,e.date);assert.equal(ev.verification,'reviewed');assert.deepEqual(ev.entities,['ent-fontaine-note-1731-unresolved','ent-brusle-note-1731-unresolved']);
+ const c=cases.get('retrocession1731');assert(c.events.includes('evt-1731-fontaine-brusle-promissory-note'));assert(c.entities.includes('ent-fontaine-note-1731-unresolved'));assert(c.entities.includes('ent-brusle-note-1731-unresolved'));
+ for(const id of e.source_ids)assert(sources.has(id));
+ assert(!flows.some(f=>(f.sources||[]).some(id=>e.source_ids.includes(id))),'Personal-note evidence cannot be added to financial-flow ledger');
+ return true;
+}
+validate(audit);
+const reject=mutate=>{const bad=structuredClone(audit);mutate(bad.entries[0]);assert.throws(()=>validate(bad));};
+reject(x=>{x.payment_verified=true;});
+reject(x=>{x.amount_verified=true;});
+reject(x=>{x.legal_liability_verified=true;});
+reject(x=>{x.corporate_link_to_company='verified_company_liability';});
+reject(x=>{x.relation_to_doc_024='connected';});
+reject(x=>{x.amount_reported.value=210000;});
+reject(x=>{x.financial_flow_entry_created=true;});
+reject(x=>{x.company_liability_entry_created=true;});
+console.log('OK: personal promissory-note index evidence remains separate from Company liability and payment records');
