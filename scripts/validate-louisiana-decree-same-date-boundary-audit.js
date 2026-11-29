@@ -72,7 +72,7 @@ function validate(data){
  assert.equal(r.financial_flow_created,false);
  assert.equal(r.payment_verified,false);
  for(const id of d.sources){
-  const s=sources.get(id);assert(s&&s.reviewed===true&&/^https:///.test(s.url)&&s.locator,'Source provenance missing: '+id);
+  const s=sources.get(id);assert(s&&s.reviewed===true&&typeof s.url==='string'&&s.url.startsWith('https://')&&s.locator,'Source provenance missing: '+id);
  }
  const council=entities.get('ent-french-superior-council-la');
  assert(council&&council.sources.includes('src-lcd-same-date-docket-1731'),'Institution entity provenance missing');
