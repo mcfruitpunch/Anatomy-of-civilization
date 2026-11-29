@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "target_document": "doc-024",
+  "audit_date": "2026-11-29",
+  "purpose": "Prevent a same-date local French Superior Council docket from being misidentified as the 24 February 1731 royal Company-debt decree.",
+  "records": [
+    {
+      "id": "boundary-same-date-lhc-docket-1731-02-24-01",
+      "document": "doc-046",
+      "date": "1731-02-24",
+      "date_basis": "LHC record date and visible handwritten docket heading; not the decree's publication or registration date",
+      "archive_record_identifier": "1731-02-24-01 (LHC page identifier 2023)",
+      "archive_record_url": "https://lacolonialdocs.org/document/2023",
+      "document_kind": "French Superior Council compiled record of judgments in sundry suits",
+      "inspection_level": "index_card_transcribed_docket_heading_date_reference_examined_all_five_800px_derivatives_handwritten_judgments_not_transcribed",
+      "images_examined": [
+        {
+          "image_id": "doc-img-125365.jpg",
+          "role": "typed English index card",
+          "url": "https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125365.jpg",
+          "content_examined": true,
+          "transcription_status": "transcribed"
+        },
+        {
+          "image_id": "doc-img-125361.jpg",
+          "role": "handwritten docket page",
+          "url": "https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125361.jpg",
+          "content_examined": true,
+          "transcription_status": "date and R:483 reference observed; remaining handwriting not reliably transcribed"
+        },
+        {
+          "image_id": "doc-img-125362.jpg",
+          "role": "blank reverse",
+          "url": "https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125362.jpg",
+          "content_examined": true,
+          "transcription_status": "blank"
+        },
+        {
+          "image_id": "doc-img-125363.jpg",
+          "role": "handwritten judgment page",
+          "url": "https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125363.jpg",
+          "content_examined": true,
+          "transcription_status": "not reliably transcribed"
+        },
+        {
+          "image_id": "doc-img-125364.jpg",
+          "role": "handwritten judgment page",
+          "url": "https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125364.jpg",
+          "content_examined": true,
+          "transcription_status": "not reliably transcribed"
+        }
+      ],
+      "index_card_heading": "DECISIONS IN SUNDRY SUITS.",
+      "index_card_transcription": [
+        "Attorney General vs Heirs of Mr. Delachaise.",
+        "Duverge vs Rossard.",
+        "Patin vs Trenaunay de Chanfret.",
+        "Marsilly vs Rossard.",
+        "Beaudois vs Couillard.",
+        "Romany vs Couillard."
+      ],
+      "docket_heading_observed": "24 février 1731; R:483; handwritten title begins “Jugements rendus …”; remaining title/case text not reliably transcribed.",
+      "periodical_reference_on_index_card": "Louisiana Historical Quarterly, Vol. 5, No. 1, January 1922, page 110.",
+      "periodical_bibliographic_crosscheck": {
+        "source_id": "src-google-books-lhq-v5-1922",
+        "record_url": "https://books.google.com/books/about/The_Louisiana_Historical_Quarterly.html?id=mEJEAQAAMAAJ",
+        "record_title": "The Louisiana Historical Quarterly, Volume 5",
+        "catalogue_metadata_year": 1923,
+        "table_of_contents_section": "Records of the Superior Council of Louisiana XIV",
+        "section_start_page": 76,
+        "next_section_start_page": 118,
+        "target_page_within_section": 110,
+        "target_page_examined": false,
+        "access_result": "Google Books PDF download HTTP 403; contents and metadata only"
+      },
+      "same_date_as_target": true,
+      "direct_link_to_target_established": false,
+      "decree_witness": false,
+      "company_named_in_index_card": false,
+      "company_liability_created": false,
+      "financial_flow_created": false,
+      "payment_verified": false,
+      "next_action": "Request/locate Louisiana Historical Quarterly vol.5 no.1 p.110 and compare it with the five LHC images; search the docket reference R:483 only for the local cases. Do not treat this docket as the royal debt decree or as evidence of registration/implementation."
+    }
+  ]
+}

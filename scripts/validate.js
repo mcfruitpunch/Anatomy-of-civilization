@@ -219,4 +219,5 @@ require('./validate-louisiana-company-accounting-retrieval.js');
 require('./validate-louisiana-claim-direction-audit.js');
 require('./validate-louisiana-jan24-company-record.js');
 require('./validate-louisiana-personal-corporate-boundary-audit.js');
+require('./validate-louisiana-decree-same-date-boundary-audit.js');
 console.log('OK: ' + sources.length + ' sources, ' + events.length + ' events, ' + entities.length + ' entities, ' + rels.length + ' relationships, ' + cases.length + ' cases, ' + systems.length + ' systems, ' + dominoes.length + ' dominoes, ' + financial.length + ' financial records, ' + ownership.length + ' ownership aggregates, ' + comparisons.length + ' country comparisons, ' + documents.length + ' archival document records, ' + routes.length + ' information channels, ' + extracts.length + ' attributed readings, ' + censusVersions.length + ' census source versions');
