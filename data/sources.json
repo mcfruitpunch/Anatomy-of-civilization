@@ -1868,5 +1868,27 @@
     "url": "https://lacolonialdocs.org/document/2022",
     "locator": "Record page examined 28 Nov 2026: French Superior Council source field; New Orleans, Province of Louisiana; date 22 Feb 1731; Private Documents, IOU/Promissory Note; record shows three images. Typed English index card #10359 (https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125360.jpg) reads: “Promissory note of Sr. Fontaine for the sum of 210 piastres (Spanish money) to Sr. Bruslé or order, payable on demand.” The handwritten note front and reverse were visually examined as 800x0 derivatives (https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125358.jpg and https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125359.jpg), but handwriting and endorsements were not reliably transcribed. Card transcription only; no payment or corporate connection established.",
     "reviewed": true
+  },
+  {
+    "id": "src-lcd-same-date-docket-1731",
+    "type": "digitized_archival_court_record_with_index_card",
+    "title": "Louisiana Historical Center record 1731-02-24-01: compiled judgments in sundry suits",
+    "author": "Louisiana Historical Center / Louisiana Colonial Documents Digitization Project",
+    "year": 1731,
+    "publisher": "Louisiana State Museum",
+    "url": "https://lacolonialdocs.org/document/2023",
+    "locator": "Record page opened 29 Nov 2026: record 1731-02-24-01, French Superior Council, New Orleans, dated 24 Feb 1731, five pages. Five distinct 800px derivatives were opened: index card doc-img-125365.jpg; docket page doc-img-125361.jpg; blank reverse doc-img-125362.jpg; handwritten judgment pages doc-img-125363.jpg and 125364.jpg. The typed English card reads “DECISIONS IN SUNDRY SUITS” and lists six suits; the docket image visibly gives 24 février 1731 and reference R:483. Exact judgments and handwritten text were not reliably transcribed. This is a local court record, not the separately catalogued royal Company-debt decree dated the same day.",
+    "reviewed": true
+  },
+  {
+    "id": "src-google-books-lhq-v5-1922",
+    "type": "bibliographic_catalogue_and_table_of_contents",
+    "title": "Google Books catalogue record and contents for The Louisiana Historical Quarterly, Volume 5",
+    "author": "John Wymond; Henry Plauché Dart; Louisiana Historical Society",
+    "year": null,
+    "publisher": "Louisiana Historical Society",
+    "url": "https://books.google.com/books/about/The_Louisiana_Historical_Quarterly.html?id=mEJEAQAAMAAJ",
+    "locator": "Google Books page examined 29 Nov 2026: title is Volume 5; bibliographic metadata gives publisher/year 1923, while contents list volume 5 nos.1–4 as January, April, July and October 1922. The table of contents lists “Records of the Superior Council of Louisiana XIV” beginning printed p.76 and “Editors Chair” at p.118; p.110 therefore falls within that listed section. The Google Books PDF download returned HTTP 403 and p.110 was not examined. This corroborates bibliographic scope only, not the docket's publication text.",
+    "reviewed": true
   }
 ]

@@ -838,9 +838,10 @@
     "type": "government",
     "name": "French Superior Council of Louisiana",
     "years": "18th century",
-    "description": "French colonial administrative council transmitting 1725 Choctaw demands to Compagnie des Indes and French officials. Source is a published scholarly reading of archival correspondence, not a verified local financial transaction.",
+    "description": "French colonial Superior Council of Louisiana, documented as the institution whose judicial records (1714–1769) are held by the Louisiana Historical Center. The entity identifies the court/institution, not a party to every record.",
     "sources": [
-      "src-musco-ellis-spring-2025"
+      "src-musco-ellis-spring-2025",
+      "src-lcd-same-date-docket-1731"
     ],
     "verification": "reviewed"
   },

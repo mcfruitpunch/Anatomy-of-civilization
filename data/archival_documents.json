@@ -850,5 +850,23 @@
       "ent-fontaine-note-1731-unresolved",
       "ent-brusle-note-1731-unresolved"
     ]
+  },
+  {
+    "id": "doc-046",
+    "date": "1731-02-24",
+    "place": "New Orleans, Province of Louisiana",
+    "title": "French Superior Council compiled record of judgments in sundry suits, 24 February 1731 (index card and docket examined; not the royal debt decree)",
+    "document_kind": "compiled_record_of_court_judgements",
+    "access_level": "index_card_transcribed_manuscript_images_previewed_not_transcribed",
+    "reference": "Louisiana Historical Center, French Superior Council record 1731-02-24-01, record-page identifier 2023: https://lacolonialdocs.org/document/2023. Five distinct 800px derivatives examined: index card https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125365.jpg; handwritten docket https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125361.jpg; blank reverse https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125362.jpg; two handwritten judgment pages https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125363.jpg and https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-125364.jpg. The card cites Louisiana Historical Quarterly, vol.5 no.1, January 1922, p.110; Google Books contents identify 'Records of the Superior Council of Louisiana XIV' beginning p.76, but p.110 itself was not examined.",
+    "established": "The LHC record identifies a five-page French Superior Council compiled record dated 24 February 1731 in New Orleans. The typed English index card labels it “DECISIONS IN SUNDRY SUITS” and lists: Attorney General vs Heirs of Mr. Delachaise; Duverge vs Rossard; Patin vs Trenaunay de Chanfret; Marsilly vs Rossard; Beaudois vs Couillard; and Romany vs Couillard. The docket image visibly carries the date 24 février 1731 and reference R:483. The index card does not name the Company of the Indies. The record is a distinct local court docket, sharing the calendar date with the royal Company-debt decree; no direct link between them is established.",
+    "limitations": "The typed index card was transcribed and all five distinct 800px image derivatives were opened. The handwritten docket heading/date and reference were visually examined; the two handwritten judgment pages were not reliably transcribed. The LHC card's citation to Louisiana Historical Quarterly vol.5 no.1 (January 1922), p.110 was not checked against p.110. Google Books metadata and table of contents were examined only: “Records of the Superior Council of Louisiana XIV” begins p.76 and “Editors Chair” p.118, but the article's page 110 content is unread. Google Books gives volume metadata year 1923 while the contents list issues in 1922; this bibliographic year discrepancy is unresolved. No judgment outcomes, named Company party, debt amount, payment, Company liability, decree registration, implementation, or direct relationship to the 24 February royal debt decree is established. The index card's party list may be incomplete relative to the handwritten record. This colonial court summary does not represent Indigenous nations or enslaved people; the LHC collection as a whole contains other records including petitions for manumission, but none is identified in this record.",
+    "sources": [
+      "src-lcd-same-date-docket-1731",
+      "src-google-books-lhq-v5-1922"
+    ],
+    "entities": [
+      "ent-french-superior-council-la"
+    ]
   }
 ]
