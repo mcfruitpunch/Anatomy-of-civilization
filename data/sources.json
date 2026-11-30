@@ -1387,24 +1387,24 @@
   },
   {
     "id": "src-lcd-1735-aug-promissory-index",
-    "type": "institutional_primary_manuscript_index_not_transcription",
+    "type": "institutional_archival_record_with_transcribed_index_card_and_manuscript_images_examined",
     "title": "Louisiana Historical Center indexed promissory-note lead 1735-08-06-01",
     "author": "Louisiana Historical Center / Louisiana Colonial Documents Digitization Project",
     "year": null,
     "publisher": "Louisiana State Museum",
     "url": "https://lacolonialdocs.org/document/2403",
-    "locator": "French Superior Council collection, New Orleans, 1735-08-06-01, dated 1735-08-06; indexed as Private Documents, IOU/Promissory Note on the Company of Indies document index. Item page names Company of Indies, Maglelaine L'Eveque, and Nicolas Pierron. Catalogue page and index inspected 29 October 2026; French manuscript text and signatures not read.",
+    "locator": "LHC French Superior Council record 1735-08-06-01, https://lacolonialdocs.org/document/2403, dated 6 Aug 1735, New Orleans; record page shows three pages and six image links that resolve to three distinct derivatives. Card doc-img-126670.jpg transcribed: 'Acknowledgment of debt by Nicolas Pierron and his wife, Magdelaine L'Eveque to Company.' Manuscript front/back doc-img-126668.jpg and 126669.jpg examined visually, not transcribed. Card cites Louisiana Historical Quarterly vol.5 no.2 (card year string 1922–23), p.270, doc.5; official LHC issue inventory identifies that issue as April 1922. Printed LHQ page and WPA Black Book 22 entry not examined. Images checked 30 Nov 2026; card supports only a Company-creditor direction report, not verified signatures, terms, amount, settlement or payment.",
     "reviewed": true
   },
   {
     "id": "src-lcd-1735-sep-promissory-index",
-    "type": "institutional_primary_manuscript_index_not_transcription",
+    "type": "institutional_archival_record_with_transcribed_index_card_and_manuscript_images_examined",
     "title": "Louisiana Historical Center indexed promissory-note lead 1735-09-01-02",
     "author": "Louisiana Historical Center / Louisiana Colonial Documents Digitization Project",
     "year": null,
     "publisher": "Louisiana State Museum",
     "url": "https://lacolonialdocs.org/document/2420",
-    "locator": "French Superior Council collection, New Orleans, 1735-09-01-02, dated 1735-09-01; indexed as Private Documents, IOU/Promissory Note on the Company of Indies document index. Item page names Company of Indies, Claude Boisson, and Magdelaine Chesne. Catalogue page and index inspected 29 October 2026; French manuscript text and signatures not read.",
+    "locator": "LHC French Superior Council record 1735-09-01-02, https://lacolonialdocs.org/document/2420, dated 1 Sep 1735, New Orleans; record page shows three pages and six image links that resolve to three distinct derivatives. Card doc-img-126735.jpg transcribed: 'Acknowledgment of indebtedness to the Company by Claude Boisson and his wife, Magdelaine Chesne.' Manuscript front/back doc-img-126733.jpg and 126734.jpg examined visually, not transcribed. Card cites Louisiana Historical Quarterly vol.8 no.1 (card year string 1925–26), p.141, doc.2; official LHC issue inventory identifies that issue as January 1925. Printed LHQ page and WPA Black Book 23 entry not examined. Images checked 30 Nov 2026; card supports only a Company-creditor direction report, not verified signatures, terms, amount, settlement or payment.",
     "reviewed": true
   },
   {
@@ -1889,6 +1889,50 @@
     "publisher": "Louisiana Historical Society",
     "url": "https://books.google.com/books/about/The_Louisiana_Historical_Quarterly.html?id=mEJEAQAAMAAJ",
     "locator": "Google Books page examined 29 Nov 2026: title is Volume 5; bibliographic metadata gives publisher/year 1923, while contents list volume 5 nos.1–4 as January, April, July and October 1922. The table of contents lists “Records of the Superior Council of Louisiana XIV” beginning printed p.76 and “Editors Chair” at p.118; p.110 therefore falls within that listed section. The Google Books PDF download returned HTTP 403 and p.110 was not examined. This corroborates bibliographic scope only, not the docket's publication text.",
+    "reviewed": true
+  },
+  {
+    "id": "src-lhc-wpa-black-books-lhq-method",
+    "type": "institutional_archival_access_and_translation_method",
+    "title": "Louisiana Historical Center support references: WPA Black Books and Louisiana Historical Quarterly summaries",
+    "author": "Louisiana Historical Center / Louisiana State Museum",
+    "year": null,
+    "publisher": "Louisiana State Museum",
+    "url": "https://louisianastatemuseum.org/sites/default/files/2024-04/Colonial%20Document%20Support%20References.pdf",
+    "locator": "Support References PDF sections 'Black Books' and 'Louisiana Historical Quarterly': WPA translations were completed in the 1930s; documents are organized chronologically and may be separated; some pages/documents are missing; WPA identifiers vary. LHQ entries are summarized translations, not complete transcriptions of every document. PDF examined 30 Nov 2026; specific Black Book entries for the two 1735 notes not examined.",
+    "reviewed": true
+  },
+  {
+    "id": "src-lhc-black-books-links-1735",
+    "type": "institutional_archival_access_route",
+    "title": "Louisiana State Museum public reference page linking 1735 WPA Black Books 22 and 23",
+    "author": "Louisiana State Museum / Louisiana Historical Center",
+    "year": null,
+    "publisher": "Louisiana State Museum",
+    "url": "https://louisianastatemuseum.org/louisiana-historical-center-colonial-documents",
+    "locator": "Reference Pages and Index Binders, lines/links for WPA Black Book 22 (1735 January–June) and Black Book 23 (1735 July–December), Dropbox links observed and opened to preview pages on 30 Nov 2026. The PDF contents could not be downloaded/read through available browser tools; neither Black Book's specific note entry has been examined.",
+    "reviewed": true
+  },
+  {
+    "id": "src-lhc-lhq-inventory-1922-25",
+    "type": "institutional_periodical_inventory",
+    "title": "Louisiana Historical Center inventory of Louisiana Historical Quarterly issues",
+    "author": "Louisiana Historical Center",
+    "year": null,
+    "publisher": "Louisiana State Museum",
+    "url": "https://static1.squarespace.com/static/58092328579fb31efea7a49e/t/5f5a551feaa9c51a0d6442de/1599755552950/LHCLHQInventory.pdf",
+    "locator": "Inventory table confirms vol.5 no.2 = April 1922 and vol.8 no.1 = January 1925. Used only to normalize the issues named on the two LHC index cards; the cited printed pages 270 and 141 were not examined. PDF table checked 30 Nov 2026.",
+    "reviewed": true
+  },
+  {
+    "id": "src-lhc-colonial-document-access",
+    "type": "institutional_archival_access_guide",
+    "title": "Louisiana Colonial Documents Digitization Project access guide",
+    "author": "Louisiana Historical Center",
+    "year": null,
+    "publisher": "Louisiana State Museum",
+    "url": "https://www.lacolonialdocs.org/post/9/access",
+    "locator": "Access guide checked 30 Nov 2026: the project states there is no comprehensive index; WPA Black Books cover most documents with summaries/translations; LHQ is available online to members and in person at the LHC Reading Room; reading-room access information provided. Access details do not establish that a specific document has been transcribed or read.",
     "reviewed": true
   }
 ]

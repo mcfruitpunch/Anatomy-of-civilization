@@ -1,0 +1,97 @@
+#!/usr/bin/env node
+// Preserve card-level receivable direction without promoting unread notes into legal/payment evidence.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const load = name => JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', name + '.json'), 'utf8'));
+const audit = load('louisiana_company_receivable_index_card_audit');
+const documents = new Map(load('archival_documents').map(d => [d.id, d]));
+const sources = new Map(load('sources').map(s => [s.id, s]));
+const extracts = new Map(load('source_extracts').map(x => [x.id, x]));
+const events = new Map(load('events').map(x => [x.id, x]));
+const cases = new Map(load('cases').map(x => [x.id, x]));
+const claims = load('louisiana_claim_direction_audit').claims;
+const ledger = load('louisiana_liability_ledger');
+const flows = load('financial_flows');
+const keys = ['id','document','record_url','record_id','date','repository','collection','record_page_count','record_page_image_link_ids','duplicate_link_pairs','distinct_image_derivatives_examined','images','index_card_transcription','index_card_citation_text','record_page_citation_line','periodical_crosscheck','company_creditor_direction','named_parties_card_report','legal_roles_signatures_verified','amount_reported','amount_terms_due_date_established','payment_or_settlement_established','connection_to_doc_024','wpa_black_book_retrieval','lhq_page_access','limitations','source_ids'].sort();
+function verifyEntry(e) {
+  assert.deepEqual(Object.keys(e).sort(), keys, e.id + ': unexpected audit field');
+  const doc = documents.get(e.document); assert(doc, e.id + ': missing archival document');
+  assert.equal(doc.date, e.date);
+  assert.equal(doc.access_level, 'index_card_transcribed_manuscript_images_examined_not_transcribed');
+  assert.equal(e.repository, 'Louisiana Historical Center');
+  assert.equal(e.record_page_count, 3);
+  assert.deepEqual(e.record_page_image_link_ids, [3,4,5,6,7,8]);
+  assert.deepEqual(e.duplicate_link_pairs, [[3,6],[4,7],[5,8]]);
+  assert.equal(e.distinct_image_derivatives_examined, 3);
+  assert.equal(e.images.length, 3);
+  for (const img of e.images) {
+    assert(img.examined === true);
+    assert(/^https:\/\/lacolonialdocs-data\.s3\.amazonaws\.com\/doc-img-800x0\/doc-img-\d+\.jpg$/.test(img.url));
+    assert(Array.isArray(img.link_ids) && img.link_ids.length === 2);
+    assert(img.link_ids[0] !== img.link_ids[1]);
+  }
+  const card = e.images.find(x => x.role === 'English index card');
+  assert(card && card.transcribed === true);
+  const manus = e.images.filter(x => x.role.startsWith('handwritten manuscript'));
+  assert.equal(manus.length, 2);
+  manus.forEach(x => assert.equal(x.transcribed, false));
+  assert.equal(e.company_creditor_direction, 'reported_by_index_card_only');
+  assert.equal(e.legal_roles_signatures_verified, false);
+  assert.equal(e.amount_reported, null);
+  assert.equal(e.amount_terms_due_date_established, false);
+  assert.equal(e.payment_or_settlement_established, false);
+  assert.equal(e.connection_to_doc_024, 'not established');
+  assert.equal(e.wpa_black_book_retrieval.page_link_observed, true);
+  assert.equal(e.wpa_black_book_retrieval.pdf_access_attempted, true);
+  assert.equal(e.wpa_black_book_retrieval.pdf_content_accessible, false);
+  assert.equal(e.wpa_black_book_retrieval.pdf_content_examined, false);
+  assert.equal(e.lhq_page_access.printed_page_examined, false);
+  assert.equal(e.periodical_crosscheck.printed_page_examined, false);
+  const sourceIds = e.source_ids;
+  assert(Array.isArray(sourceIds) && sourceIds.length >= 4);
+  for (const id of sourceIds) {
+    const s = sources.get(id);
+    assert(s && s.reviewed === true && /^https:\/\//.test(s.url) && s.locator, e.id + ': missing reviewed source ' + id);
+    assert(doc.sources.includes(id), e.id + ': source not attached to document ' + id);
+  }
+  const claim = claims.find(x => x.document === e.document); assert(claim, e.id + ': claim-direction row missing');
+  assert.equal(claim.claim_direction, 'company_receivable_reported_by_index_card');
+  assert.equal(claim.amount_reported.value, null);
+  assert.equal(claim.amount_verified, false);
+  assert.equal(claim.liability_adjudicated, false);
+  assert.equal(claim.payment_verified, false);
+  assert.equal(claim.relation_to_doc_024, 'not established; no explicit decree cross-reference');
+  assert(claim.source_ids.includes(e.document === 'doc-031' ? 'src-lcd-1735-aug-promissory-index' : 'src-lcd-1735-sep-promissory-index'));
+  const row = ledger.find(x => x.document === e.document); assert(row, e.id + ': liability review row missing');
+  assert.equal(row.review, 'index_card_transcribed_manuscript_images_examined_not_transcribed');
+  for (const field of ['paid','transfer','liable']) assert.equal(row[field], null);
+  const extract = extracts.get(e.document === 'doc-031' ? 'extract-019' : 'extract-020'); assert(extract);
+  assert.equal(extract.reading_level, 'institutional_index_card_transcription_not_original_manuscript');
+  assert.equal(extract.reported_numbers.length, 0);
+  assert.equal(extract.event, e.document === 'doc-031' ? 'evt-1735-08-06-pierron-leveque-company-debt-card' : 'evt-1735-09-01-boisson-chesne-company-debt-card');
+  const event = events.get(extract.event); assert(event);
+  assert.equal(event.date, e.date);
+  assert.equal(event.status, 'documented');
+  assert.equal(event.verification, 'reviewed');
+  assert(event.sources.includes(e.document === 'doc-031' ? 'src-lcd-1735-aug-promissory-index' : 'src-lcd-1735-sep-promissory-index'));
+  assert.deepEqual(event.entities, ['ent-compagnie-indes-france']);
+  assert(cases.get('retrocession1731')?.events.includes(event.id));
+  assert(!flows.some(f => (f.sources || []).some(id => sourceIds.includes(id))), 'Index-card receivable evidence cannot create a financial flow');
+}
+assert.equal(audit.version, '1.0');
+assert(/card-level/i.test(audit.purpose));
+assert.equal(audit.entries.length, 2);
+assert.deepEqual(audit.entries.map(x => x.document).sort(), ['doc-031','doc-032']);
+audit.entries.forEach(verifyEntry);
+const reject = (id, mutate) => { const bad = structuredClone(audit); const e = bad.entries.find(x => x.id === id); assert(e); mutate(e); assert.throws(() => verifyEntry(e)); };
+reject('audit-1735-08-06-pierron-leveque', x => { x.amount_reported = 210; });
+reject('audit-1735-08-06-pierron-leveque', x => { x.payment_or_settlement_established = true; });
+reject('audit-1735-08-06-pierron-leveque', x => { x.connection_to_doc_024 = 'established'; });
+reject('audit-1735-08-06-pierron-leveque', x => { x.legal_roles_signatures_verified = true; });
+reject('audit-1735-08-06-pierron-leveque', x => { x.images[1].transcribed = true; });
+reject('audit-1735-09-01-boisson-chesne', x => { x.amount_reported = 5000; });
+reject('audit-1735-09-01-boisson-chesne', x => { x.payment_or_settlement_established = true; });
+reject('audit-1735-09-01-boisson-chesne', x => { x.connection_to_doc_024 = 'established'; });
+reject('audit-1735-09-01-boisson-chesne', x => { x.lhq_page_access.printed_page_examined = true; });
+console.log('OK: two 1735 Company receivable index cards transcribed; manuscript text, roles, amount, payment and decree connection remain unverified');

@@ -16,7 +16,7 @@ const allowed = [
 function validate(data) {
   assert.equal(data.version, '1.0');
   assert(/not a financial-flow ledger/i.test(data.purpose));
-  assert.equal(data.claims.length, 9);
+  assert.equal(data.claims.length, 11);
   assert.equal(new Set(data.claims.map(x => x.id)).size, data.claims.length);
   for (const c of data.claims) {
     assert.deepEqual(Object.keys(c).sort(), allowed, c.id + ': unexpected field');
@@ -76,6 +76,24 @@ function validate(data) {
   assert.equal(salmon.alleged_payee, null);
   assert.equal(salmon.liability_adjudicated, false);
   assert.equal(salmon.payment_verified, false);
+  const pierron = byId('claim-1735-aug-pierron-leveque-company-receivable-card');
+  assert.equal(pierron.document, 'doc-031');
+  assert.equal(pierron.claim_direction, 'company_receivable_reported_by_index_card');
+  assert.equal(pierron.creditor_or_claimant, 'Company of the Indies (typed index-card wording)');
+  assert.equal(pierron.party_described_as_owing, 'Nicolas Pierron and Magdelaine L\'Eveque (typed index-card wording; legal roles/signatures unverified)');
+  assert.equal(pierron.amount_reported.value, null);
+  assert.equal(pierron.amount_verified, false);
+  assert.equal(pierron.payment_verified, false);
+  assert.equal(pierron.relation_to_doc_024, 'not established; no explicit decree cross-reference');
+  const boisson = byId('claim-1735-sep-boisson-chesne-company-receivable-card');
+  assert.equal(boisson.document, 'doc-032');
+  assert.equal(boisson.claim_direction, 'company_receivable_reported_by_index_card');
+  assert.equal(boisson.creditor_or_claimant, 'Company of the Indies (typed index-card wording)');
+  assert.equal(boisson.party_described_as_owing, 'Claude Boisson and Magdelaine Chesne (typed index-card wording; legal roles/signatures unverified)');
+  assert.equal(boisson.amount_reported.value, null);
+  assert.equal(boisson.amount_verified, false);
+  assert.equal(boisson.payment_verified, false);
+  assert.equal(boisson.relation_to_doc_024, 'not established; no explicit decree cross-reference');
   const jan24 = byId('claim-1731-company-to-crown-retrocession-submission');
   assert.equal(jan24.document, 'doc-021');
   assert.equal(jan24.claim_direction, 'company_authorized_submission_to_pay_french_crown_as_retrocession_equivalent');
@@ -86,7 +104,7 @@ function validate(data) {
   assert.equal(jan24.liability_adjudicated, false);
   assert.equal(jan24.payment_verified, false);
   assert(/not established/.test(jan24.relation_to_doc_024));
-  const newSourceIds = new Set(['src-hnoc-1732-company-treasury-memo','src-hnoc-1735-company-half-debt-reply','src-anom-1734-salmon-letter-catalogue','src-saadani-2008-louisiana-impasse','src-lcd-retrocession-1731','src-lcd-indexing-method-and-wpa']);
+  const newSourceIds = new Set(['src-hnoc-1732-company-treasury-memo','src-hnoc-1735-company-half-debt-reply','src-anom-1734-salmon-letter-catalogue','src-saadani-2008-louisiana-impasse','src-lcd-retrocession-1731','src-lcd-indexing-method-and-wpa','src-lcd-1735-aug-promissory-index','src-lcd-1735-sep-promissory-index','src-lhc-wpa-black-books-lhq-method','src-lhc-black-books-links-1735','src-lhc-lhq-inventory-1922-25','src-lhc-colonial-document-access']);
   assert(!flows.some(f => (f.sources || []).some(id => newSourceIds.has(id))), 'Catalogue abstracts must not become financial flows');
   return true;
 }
@@ -109,5 +127,13 @@ reject('claim-1734-company-house-advance-claims', x => { x.payment_verified = tr
 reject('claim-1731-company-to-crown-retrocession-submission', x => { x.amount_reported.value = 3600000; });
 reject('claim-1731-company-to-crown-retrocession-submission', x => { x.amount_verified = true; });
 reject('claim-1731-company-to-crown-retrocession-submission', x => { x.payment_verified = true; });
+reject('claim-1735-aug-pierron-leveque-company-receivable-card', x => { x.claim_direction = 'company_to_french_treasury_as_catalogue_abstract_describes'; });
+reject('claim-1735-aug-pierron-leveque-company-receivable-card', x => { x.amount_reported.value = 210; });
+reject('claim-1735-aug-pierron-leveque-company-receivable-card', x => { x.payment_verified = true; });
+reject('claim-1735-aug-pierron-leveque-company-receivable-card', x => { x.relation_to_doc_024 = 'established'; });
+reject('claim-1735-sep-boisson-chesne-company-receivable-card', x => { x.party_described_as_owing = 'French Crown'; });
+reject('claim-1735-sep-boisson-chesne-company-receivable-card', x => { x.amount_reported.value = 5000; });
+reject('claim-1735-sep-boisson-chesne-company-receivable-card', x => { x.payment_verified = true; });
+reject('claim-1735-sep-boisson-chesne-company-receivable-card', x => { x.relation_to_doc_024 = 'established'; });
 
-console.log('OK: nine Louisiana claim-direction records; Company creditor/debtor distinctions preserved; ambiguous 1735 reply and card conflicts remain unresolved; no liability or payment promoted');
+console.log('OK: eleven Louisiana claim-direction records; Company creditor/debtor distinctions preserved; ambiguous 1735 reply and card conflicts remain unresolved; no liability or payment promoted');

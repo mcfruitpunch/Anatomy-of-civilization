@@ -21,8 +21,8 @@ const reviewByDocument = new Map([
   ['doc-019', 'abstract'],   // Sep 2 1732 ministerial letter
   ['doc-033', 'abstract'],   // Sep 30 1733 Council letter about Company notes; NOT the alleged same-day ordinance
   ['doc-030', 'abstract'],   // Mar 30 1735 Council ordinance: Company-as-creditor; original clauses unread
-  ['doc-031', 'catalogue'],  // Aug 6 1735 indexed promissory note; contractual roles unread
-  ['doc-032', 'catalogue'],  // Sep 1 1735 indexed promissory note; contractual roles unread
+  ['doc-031', 'index_card_transcribed_manuscript_images_examined_not_transcribed'],  // Aug 6 1735 card transcribed; handwritten note unread
+  ['doc-032', 'index_card_transcribed_manuscript_images_examined_not_transcribed'],  // Sep 1 1735 card transcribed; handwritten note unread
   ['doc-026', 'catalogue'],  // Oct 19 1735 indexed creditors' agreement; no clauses read
   ['doc-027', 'index_card_transcribed_manuscript_unread'],  // Aug 20 1736 card #6022 transcribed; two manuscript pages unread; no payment verified
   ['doc-028', 'catalogue'],  // May 11 1737 indexed receipt; payer/payee unknown
@@ -172,13 +172,17 @@ for (const docId of ['doc-027', 'doc-028']) {
 for (const docId of ['doc-031', 'doc-032']) {
   const row = rows.find(r => r.document === docId);
   assert(row, 'Indexed promissory-note lead missing: ' + docId);
-  assert.equal(row.review, 'catalogue');
+  assert.equal(row.review, 'index_card_transcribed_manuscript_images_examined_not_transcribed');
+  assert.equal(byDocument.get(docId)?.access_level, 'index_card_transcribed_manuscript_images_examined_not_transcribed');
+  assert(/index card.*transcrib/i.test(byDocument.get(docId)?.established || ''));
+  assert(/handwritten.*not.*transcribed|manuscript.*not.*transcribed|images.*not.*transcribed/i.test(byDocument.get(docId)?.limitations || ''));
   for (const field of ['paid', 'transfer', 'liable']) {
     assert.throws(() => verify({...row, [field]: 'Company of Indies'}));
   }
   assert.throws(() => verify({...row, promisor: 'Company of Indies'}));
   assert.throws(() => verify({...row, payment_amount: 1}));
   assert.throws(() => verify({...row, review: 'original_note_transcribed'}));
+  assert.throws(() => verify({...row, review: 'catalogue'}));
 }
 
 // The 1732 memoir and 1735 reply remain catalogue abstracts, not adjudications or payments.
@@ -191,4 +195,4 @@ for (const docId of ['doc-040', 'doc-041']) {
   assert.throws(() => verify({...row, review: 'original_letter_transcribed'}));
 }
 
-console.log('OK: seventeen Louisiana archival leads; January retrocession facsimile evidence level; strict null payment/liability fixtures and thumbnail-only local Council gate');
+console.log('OK: seventeen Louisiana archival leads; two 1735 receivable cards upgraded to card-transcribed evidence; January retrocession facsimile evidence level; strict null payment/liability fixtures and thumbnail-only local Council gate');

@@ -1,0 +1,226 @@
+{
+  "version": "1.0",
+  "purpose": "Card-level evidence audit of two LHC English index cards describing acknowledgments of indebtedness to the Company. Cards are transcribed; original handwritten note images were examined but not transcribed. Preserve the Company's creditor direction without inferring signatures, amounts, settlement, or link to the 24 February 1731 debt decree.",
+  "entries": [
+    {
+      "id": "audit-1735-08-06-pierron-leveque",
+      "document": "doc-031",
+      "record_url": "https://lacolonialdocs.org/document/2403",
+      "record_id": "1735-08-06-01",
+      "date": "1735-08-06",
+      "repository": "Louisiana Historical Center",
+      "collection": "French Superior Council; item page categorizes Private Documents, IOU/Promissory Note",
+      "record_page_count": 3,
+      "record_page_image_link_ids": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "duplicate_link_pairs": [
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "distinct_image_derivatives_examined": 3,
+      "images": [
+        {
+          "image_id": "126670",
+          "role": "English index card",
+          "link_ids": [
+            3,
+            6
+          ],
+          "url": "https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-126670.jpg",
+          "examined": true,
+          "transcribed": true
+        },
+        {
+          "image_id": "126668",
+          "role": "handwritten manuscript front",
+          "link_ids": [
+            4,
+            7
+          ],
+          "url": "https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-126668.jpg",
+          "examined": true,
+          "transcribed": false
+        },
+        {
+          "image_id": "126669",
+          "role": "handwritten manuscript reverse",
+          "link_ids": [
+            5,
+            8
+          ],
+          "url": "https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-126669.jpg",
+          "examined": true,
+          "transcribed": false
+        }
+      ],
+      "index_card_transcription": "Acknowledgment of debt by Nicolas Pierron and his wife, Magdelaine L'Eveque to Company.",
+      "index_card_citation_text": "Entered in Louisiana Historical Quarterly, Vol.5, No.2, 1922-23, page 270, Doc.5.",
+      "record_page_citation_line": "LA Historical Quarterly # Vol.5 #2, 4/1922, pg.270",
+      "periodical_crosscheck": {
+        "volume": 5,
+        "issue": 2,
+        "month": "April",
+        "year": 1922,
+        "page": 270,
+        "document": 5,
+        "printed_page_examined": false,
+        "source_id": "src-lhc-lhq-inventory-1922-25"
+      },
+      "company_creditor_direction": "reported_by_index_card_only",
+      "named_parties_card_report": "Nicolas Pierron and wife Magdelaine L'Eveque",
+      "legal_roles_signatures_verified": false,
+      "amount_reported": null,
+      "amount_terms_due_date_established": false,
+      "payment_or_settlement_established": false,
+      "connection_to_doc_024": "not established",
+      "wpa_black_book_retrieval": {
+        "number": 22,
+        "period": "1735 January-June",
+        "url": "https://www.dropbox.com/scl/fi/pl17e5bgproco3u1c0mfk/Black_Book_22_1735_Jan-June.pdf?dl=0&rlkey=qni60fw5w2inqsz750r1c2p0s&st=82tsa177",
+        "page_link_observed": true,
+        "pdf_access_attempted": true,
+        "pdf_content_accessible": false,
+        "pdf_content_examined": false
+      },
+      "lhq_page_access": {
+        "available_online_to_members_or_in_lhc_reading_room": true,
+        "printed_page_examined": false,
+        "next_action": "Obtain vol.5 no.2, p.270, document 5; compare its translation with card and manuscript"
+      },
+      "limitations": "The index card reports a Company receivable; it is not a transcription of the original French note. Handwritten front/reverse images are too faint for reliable reading in the accessible derivatives. No amount, terms, due date, signatures, adjudication, receipt, payment or relationship to the 24 February 1731 decree is established. The named wife appears on the card, but her contractual role and signature are unverified. The LHC's indexing method warns that women and enslaved people can be omitted; this record cannot stand for all colonial debtors or people affected by coercive systems.",
+      "source_ids": [
+        "src-lcd-1735-aug-promissory-index",
+        "src-lhc-wpa-black-books-lhq-method",
+        "src-lhc-black-books-links-1735",
+        "src-lhc-lhq-inventory-1922-25",
+        "src-lhc-colonial-document-access"
+      ]
+    },
+    {
+      "id": "audit-1735-09-01-boisson-chesne",
+      "document": "doc-032",
+      "record_url": "https://lacolonialdocs.org/document/2420",
+      "record_id": "1735-09-01-02",
+      "date": "1735-09-01",
+      "repository": "Louisiana Historical Center",
+      "collection": "French Superior Council; item page categorizes Private Documents, IOU/Promissory Note",
+      "record_page_count": 3,
+      "record_page_image_link_ids": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "duplicate_link_pairs": [
+        [
+          3,
+          6
+        ],
+        [
+          4,
+          7
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "distinct_image_derivatives_examined": 3,
+      "images": [
+        {
+          "image_id": "126735",
+          "role": "English index card",
+          "link_ids": [
+            3,
+            6
+          ],
+          "url": "https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-126735.jpg",
+          "examined": true,
+          "transcribed": true
+        },
+        {
+          "image_id": "126733",
+          "role": "handwritten manuscript front",
+          "link_ids": [
+            4,
+            7
+          ],
+          "url": "https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-126733.jpg",
+          "examined": true,
+          "transcribed": false
+        },
+        {
+          "image_id": "126734",
+          "role": "handwritten manuscript reverse",
+          "link_ids": [
+            5,
+            8
+          ],
+          "url": "https://lacolonialdocs-data.s3.amazonaws.com/doc-img-800x0/doc-img-126734.jpg",
+          "examined": true,
+          "transcribed": false
+        }
+      ],
+      "index_card_transcription": "Acknowledgment of indebtedness to the Company by Claude Boisson and his wife, Magdelaine Chesne.",
+      "index_card_citation_text": "As listed in Louisiana Historical Quarterly, Vol. 8, No. 1, 1925-26, page 141, Document 2.",
+      "record_page_citation_line": "LA Historical Quarterly # Vol.8 #1, 0/1925, pg.141",
+      "periodical_crosscheck": {
+        "volume": 8,
+        "issue": 1,
+        "month": "January",
+        "year": 1925,
+        "page": 141,
+        "document": 2,
+        "printed_page_examined": false,
+        "source_id": "src-lhc-lhq-inventory-1922-25"
+      },
+      "company_creditor_direction": "reported_by_index_card_only",
+      "named_parties_card_report": "Claude Boisson and wife Magdelaine Chesne",
+      "legal_roles_signatures_verified": false,
+      "amount_reported": null,
+      "amount_terms_due_date_established": false,
+      "payment_or_settlement_established": false,
+      "connection_to_doc_024": "not established",
+      "wpa_black_book_retrieval": {
+        "number": 23,
+        "period": "1735 July-December",
+        "url": "https://www.dropbox.com/scl/fi/sydbatqp828ryib66u40s/Black_Book_23_1735_July-Dec.pdf?dl=0&rlkey=runw490km8ialc0rzte9w06tj&st=amk0peis",
+        "page_link_observed": true,
+        "pdf_access_attempted": true,
+        "pdf_content_accessible": false,
+        "pdf_content_examined": false
+      },
+      "lhq_page_access": {
+        "available_online_to_members_or_in_lhc_reading_room": true,
+        "printed_page_examined": false,
+        "next_action": "Obtain vol.8 no.1, p.141, document 2; compare its translation with card and manuscript"
+      },
+      "limitations": "The index card reports a Company receivable; it is not a transcription of the original French note. Handwritten front/reverse images are too faint for reliable reading in the accessible derivatives. No amount, terms, due date, signatures, adjudication, receipt, payment or relationship to the 24 February 1731 decree is established. The named wife appears on the card, but her contractual role and signature are unverified. The LHC's indexing method warns that women and enslaved people can be omitted; this record cannot stand for all colonial debtors or people affected by coercive systems.",
+      "source_ids": [
+        "src-lcd-1735-sep-promissory-index",
+        "src-lhc-wpa-black-books-lhq-method",
+        "src-lhc-black-books-links-1735",
+        "src-lhc-lhq-inventory-1922-25",
+        "src-lhc-colonial-document-access"
+      ]
+    }
+  ]
+}

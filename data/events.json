@@ -1459,5 +1459,43 @@
       "ent-fontaine-note-1731-unresolved",
       "ent-brusle-note-1731-unresolved"
     ]
+  },
+  {
+    "id": "evt-1735-08-06-pierron-leveque-company-debt-card",
+    "date": "1735-08-06",
+    "title": "LHC index card reports Pierron–L'Eveque acknowledgment of debt to Company",
+    "summary": "The Louisiana Historical Center's English index card for French Superior Council record 1735-08-06-01 reports an acknowledgment of debt by Nicolas Pierron and his wife, Magdelaine L'Eveque, to the Company. The card describes the Company as creditor. The two handwritten note images were visually examined but not transcribed; amount, contractual roles/signatures, terms, payment, settlement, and a connection to the 24 February 1731 decree are not established. The card cites LHQ vol.5 no.2, p.270, document 5; the LHC issue inventory identifies that issue as April 1922, but the printed page and WPA Black Book 22 entry remain unread.",
+    "case": "retrocession1731",
+    "entities": [
+      "ent-compagnie-indes-france"
+    ],
+    "status": "documented",
+    "verification": "reviewed",
+    "sources": [
+      "src-lcd-1735-aug-promissory-index",
+      "src-lhc-wpa-black-books-lhq-method",
+      "src-lhc-black-books-links-1735",
+      "src-lhc-lhq-inventory-1922-25",
+      "src-lhc-colonial-document-access"
+    ]
+  },
+  {
+    "id": "evt-1735-09-01-boisson-chesne-company-debt-card",
+    "date": "1735-09-01",
+    "title": "LHC index card reports Boisson–Chesne acknowledgment of indebtedness to Company",
+    "summary": "The Louisiana Historical Center's English index card for French Superior Council record 1735-09-01-02 reports an acknowledgment of indebtedness to the Company by Claude Boisson and his wife, Magdelaine Chesne. The card describes the Company as creditor. The two handwritten note images were visually examined but not transcribed; amount, contractual roles/signatures, terms, payment, settlement, and a connection to the 24 February 1731 decree are not established. The card cites LHQ vol.8 no.1, p.141, document 2; the LHC issue inventory identifies that issue as January 1925, but the printed page and WPA Black Book 23 entry remain unread.",
+    "case": "retrocession1731",
+    "entities": [
+      "ent-compagnie-indes-france"
+    ],
+    "status": "documented",
+    "verification": "reviewed",
+    "sources": [
+      "src-lcd-1735-sep-promissory-index",
+      "src-lhc-wpa-black-books-lhq-method",
+      "src-lhc-black-books-links-1735",
+      "src-lhc-lhq-inventory-1922-25",
+      "src-lhc-colonial-document-access"
+    ]
   }
 ]

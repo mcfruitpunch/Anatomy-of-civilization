@@ -542,5 +542,51 @@
     ],
     "event": "evt-1731-fontaine-brusle-promissory-note",
     "case": "retrocession1731"
+  },
+  {
+    "id": "extract-019",
+    "title": "Index card reports Pierron–L'Eveque acknowledgment of debt to Company",
+    "date": "1735-08-06",
+    "date_role": "LHC record and index-card date; handwritten note date not independently transcribed",
+    "place": "New Orleans, Province of Louisiana (LHC record context)",
+    "record_kind": "institutional_index_card_transcription_of_private_debt_acknowledgment",
+    "reading_level": "institutional_index_card_transcription_not_original_manuscript",
+    "language_original": "fr",
+    "paraphrase": "The Louisiana Historical Center's English index card for record 1735-08-06-01 reports an acknowledgment of debt by Nicolas Pierron and his wife, Magdelaine L'Eveque, to the Company. The Company is described as creditor in the card; the original French instrument and signatures were not transcribed.",
+    "transcription": "Acknowledgment of debt by Nicolas Pierron and his wife, Magdelaine L'Eveque to Company.",
+    "reported_numbers": [],
+    "limitations": "Index-card transcription only. The handwritten front and reverse images were examined visually but not reliably transcribed. No amount, terms, due date, signatures, adjudication, payment, settlement, or relationship to the 24 February 1731 decree is established. The card's cited LHQ vol.5 no.2 p.270 document 5 was not examined; LHC inventory cross-check identifies issue as April 1922. The WPA Black Book 22 PDF link was opened but its content could not be accessed in this run. The card names a wife but does not verify her contractual role or signature.",
+    "sources": [
+      "src-lcd-1735-aug-promissory-index",
+      "src-lhc-wpa-black-books-lhq-method",
+      "src-lhc-black-books-links-1735",
+      "src-lhc-lhq-inventory-1922-25",
+      "src-lhc-colonial-document-access"
+    ],
+    "event": "evt-1735-08-06-pierron-leveque-company-debt-card",
+    "case": "retrocession1731"
+  },
+  {
+    "id": "extract-020",
+    "title": "Index card reports Boisson–Chesne acknowledgment of indebtedness to Company",
+    "date": "1735-09-01",
+    "date_role": "LHC record and index-card date; handwritten note date not independently transcribed",
+    "place": "New Orleans, Province of Louisiana (LHC record context)",
+    "record_kind": "institutional_index_card_transcription_of_private_debt_acknowledgment",
+    "reading_level": "institutional_index_card_transcription_not_original_manuscript",
+    "language_original": "fr",
+    "paraphrase": "The Louisiana Historical Center's English index card for record 1735-09-01-02 reports an acknowledgment of indebtedness to the Company by Claude Boisson and his wife, Magdelaine Chesne. The Company is described as creditor in the card; the original French instrument and signatures were not transcribed.",
+    "transcription": "Acknowledgment of indebtedness to the Company by Claude Boisson and his wife, Magdelaine Chesne.",
+    "reported_numbers": [],
+    "limitations": "Index-card transcription only. The handwritten front and reverse images were examined visually but not reliably transcribed. No amount, terms, due date, signatures, adjudication, payment, settlement, or relationship to the 24 February 1731 decree is established. The card's cited LHQ vol.8 no.1 p.141 document 2 was not examined; LHC inventory cross-check identifies issue as January 1925. The WPA Black Book 23 PDF link was opened but its content could not be accessed in this run. The card names a wife but does not verify her contractual role or signature.",
+    "sources": [
+      "src-lcd-1735-sep-promissory-index",
+      "src-lhc-wpa-black-books-lhq-method",
+      "src-lhc-black-books-links-1735",
+      "src-lhc-lhq-inventory-1922-25",
+      "src-lhc-colonial-document-access"
+    ],
+    "event": "evt-1735-09-01-boisson-chesne-company-debt-card",
+    "case": "retrocession1731"
   }
 ]
