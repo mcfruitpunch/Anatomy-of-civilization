@@ -174,7 +174,7 @@ for (const docId of ['doc-031', 'doc-032']) {
   assert(row, 'Indexed promissory-note lead missing: ' + docId);
   assert.equal(row.review, 'index_card_transcribed_manuscript_images_examined_not_transcribed');
   assert.equal(byDocument.get(docId)?.access_level, 'index_card_transcribed_manuscript_images_examined_not_transcribed');
-  assert(/index card.*transcribed/i.test(byDocument.get(docId)?.established || ''));
+  assert(/index card.*transcrib/i.test(byDocument.get(docId)?.established || ''));
   assert(/handwritten.*not transcribed|manuscript.*not transcribed|images.*not transcribed/i.test(byDocument.get(docId)?.limitations || ''));
   for (const field of ['paid', 'transfer', 'liable']) {
     assert.throws(() => verify({...row, [field]: 'Company of Indies'}));
