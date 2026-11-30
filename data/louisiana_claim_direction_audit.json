@@ -250,6 +250,68 @@
       "source_ids": [
         "src-lcd-retrocession-1731"
       ]
+    },
+    {
+      "id": "claim-1735-aug-pierron-leveque-company-receivable-card",
+      "document": "doc-031",
+      "date": "1735-08-06",
+      "date_basis": "LHC record page and typed index-card date; handwritten note date not transcribed",
+      "claim_direction": "company_receivable_reported_by_index_card",
+      "creditor_or_claimant": "Company of the Indies (typed index-card wording)",
+      "party_described_as_owing": "Nicolas Pierron and Magdelaine L'Eveque (typed index-card wording; legal roles/signatures unverified)",
+      "decision_maker": null,
+      "instrument_or_proceeding": "Private IOU/promissory note category; index card reports acknowledgment of debt to Company; two manuscript images unread",
+      "alleged_payee": null,
+      "amount_reported": {
+        "text": null,
+        "value": null,
+        "unit": null,
+        "verification": "not stated on index card; manuscript not transcribed"
+      },
+      "amount_verified": false,
+      "liability_adjudicated": false,
+      "payment_verified": false,
+      "evidence_level": "index_card_transcribed_manuscript_images_examined_not_transcribed",
+      "archival_locator": "LHC record 1735-08-06-01 /document/2403; card doc-img-126670.jpg; manuscript front/back doc-img-126668.jpg and 126669.jpg; card LHQ vol.5 no.2, p.270, doc.5 (printed page unread; LHC inventory says April 1922).",
+      "relation_to_doc_024": "not established; no explicit decree cross-reference",
+      "source_ids": [
+        "src-lcd-1735-aug-promissory-index",
+        "src-lhc-wpa-black-books-lhq-method",
+        "src-lhc-black-books-links-1735",
+        "src-lhc-lhq-inventory-1922-25",
+        "src-lhc-colonial-document-access"
+      ]
+    },
+    {
+      "id": "claim-1735-sep-boisson-chesne-company-receivable-card",
+      "document": "doc-032",
+      "date": "1735-09-01",
+      "date_basis": "LHC record page and typed index-card date; handwritten note date not transcribed",
+      "claim_direction": "company_receivable_reported_by_index_card",
+      "creditor_or_claimant": "Company of the Indies (typed index-card wording)",
+      "party_described_as_owing": "Claude Boisson and Magdelaine Chesne (typed index-card wording; legal roles/signatures unverified)",
+      "decision_maker": null,
+      "instrument_or_proceeding": "Private IOU/promissory note category; index card reports acknowledgment of indebtedness to Company; two manuscript images unread",
+      "alleged_payee": null,
+      "amount_reported": {
+        "text": null,
+        "value": null,
+        "unit": null,
+        "verification": "not stated on index card; manuscript not transcribed"
+      },
+      "amount_verified": false,
+      "liability_adjudicated": false,
+      "payment_verified": false,
+      "evidence_level": "index_card_transcribed_manuscript_images_examined_not_transcribed",
+      "archival_locator": "LHC record 1735-09-01-02 /document/2420; card doc-img-126735.jpg; manuscript front/back doc-img-126733.jpg and 126734.jpg; card LHQ vol.8 no.1, p.141, doc.2 (printed page unread; LHC inventory says January 1925).",
+      "relation_to_doc_024": "not established; no explicit decree cross-reference",
+      "source_ids": [
+        "src-lcd-1735-aug-promissory-index",
+        "src-lhc-wpa-black-books-lhq-method",
+        "src-lhc-black-books-links-1735",
+        "src-lhc-lhq-inventory-1922-25",
+        "src-lhc-colonial-document-access"
+      ]
     }
   ]
 }
