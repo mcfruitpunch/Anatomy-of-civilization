@@ -20,7 +20,7 @@ function validate(data) {
   assert.equal(documents.get('doc-024')?.access_level, 'catalogue_metadata_only',
     'The 1731 debt decree must remain catalogue-only until its operative text is read');
   assert.equal(ids.size, data.leads.length, 'Duplicate lead IDs');
-  assert.equal(data.leads.length, 13, 'Expected thirteen bounded LHC/HNOC/ANOM/LLMC retrieval leads');
+  assert.equal(data.leads.length, 15, 'Expected fifteen bounded LHC/HNOC/ANOM/LLMC retrieval leads');
   for (const lead of data.leads) {
     assert(Array.isArray(lead.source_ids) && lead.source_ids.length > 0, lead.id + ': source IDs required');
     for (const sourceId of lead.source_ids) {
@@ -245,6 +245,28 @@ function validate(data) {
   assert.equal(salmonLedger?.review, 'abstract');
   for (const field of ['paid','transfer','liable']) assert.equal(salmonLedger?.[field], null);
 
+  const pierronLead = get('lead-lhc-1735-aug-pierron-leveque-card-and-wpa');
+  assert.equal(pierronLead.related_document, 'doc-031');
+  assert.equal(pierronLead.record_id, '1735-08-06-01');
+  assert.equal(pierronLead.evidence_level, 'index_card_transcribed_manuscript_images_examined_not_transcribed');
+  assert.equal(pierronLead.company_as_creditor_reported_by_card, true);
+  assert.equal(pierronLead.manuscript_transcribed, false);
+  assert.equal(pierronLead.amount_or_terms_established, false);
+  assert.equal(pierronLead.payment_established, false);
+  assert.equal(pierronLead.relation_to_doc_024, 'not established');
+  assert.equal(pierronLead.cited_periodical.printed_page_examined, false);
+  assert.equal(pierronLead.wpa_black_book.contents_examined, false);
+  const boissonLead = get('lead-lhc-1735-sep-boisson-chesne-card-and-wpa');
+  assert.equal(boissonLead.related_document, 'doc-032');
+  assert.equal(boissonLead.record_id, '1735-09-01-02');
+  assert.equal(boissonLead.evidence_level, 'index_card_transcribed_manuscript_images_examined_not_transcribed');
+  assert.equal(boissonLead.company_as_creditor_reported_by_card, true);
+  assert.equal(boissonLead.manuscript_transcribed, false);
+  assert.equal(boissonLead.amount_or_terms_established, false);
+  assert.equal(boissonLead.payment_established, false);
+  assert.equal(boissonLead.relation_to_doc_024, 'not established');
+  assert.equal(boissonLead.cited_periodical.printed_page_examined, false);
+  assert.equal(boissonLead.wpa_black_book.contents_examined, false);
   const procedures = get('lead-rg377-1729-lorme-account-examination-procedures');
   assert.equal(procedures.record_id, '1729090601');
   assert.equal(procedures.series_reference, 'B43:872-877');
@@ -284,6 +306,12 @@ rejectMutation('lead-lhc-1736-labbe-guillon-receipt', x => { x.original_manuscri
 rejectMutation('lead-lhc-1736-labbe-guillon-receipt', x => { x.connection_to_doc_024 = 'established'; });
 rejectMutation('lead-lhc-1736-labbe-guillon-receipt', x => { x.debt_direction_verified = true; });
 rejectMutation('lead-lhc-1736-labbe-guillon-receipt', x => { x.reported_debt_amount.verification = 'original_text_transcribed'; });
+rejectMutation('lead-lhc-1735-aug-pierron-leveque-card-and-wpa', x => { x.payment_established = true; });
+rejectMutation('lead-lhc-1735-aug-pierron-leveque-card-and-wpa', x => { x.manuscript_transcribed = true; });
+rejectMutation('lead-lhc-1735-aug-pierron-leveque-card-and-wpa', x => { x.relation_to_doc_024 = 'established'; });
+rejectMutation('lead-lhc-1735-sep-boisson-chesne-card-and-wpa', x => { x.amount_or_terms_established = true; });
+rejectMutation('lead-lhc-1735-sep-boisson-chesne-card-and-wpa', x => { x.payment_established = true; });
+rejectMutation('lead-lhc-1735-sep-boisson-chesne-card-and-wpa', x => { x.relation_to_doc_024 = 'established'; });
 
 
-console.log('OK: LHC RG3/RG377/RG1, HNOC C13c, ANOM COL G1 and UL Lafayette retrieval leads remain finding-aid or catalogue metadata; no decree text, audit result, verified payment or item-level absence is claimed; the 1734 Salmon letter remains catalogue-only and the 1736 Labbé/Guillon receipt remains index-card-level');
+console.log('OK: LHC RG3/RG377/RG1, HNOC C13c, ANOM COL G1 and UL Lafayette retrieval leads remain finding-aid or catalogue metadata; no decree text, audit result, verified payment or item-level absence is claimed; the 1734 Salmon letter remains catalogue-only, the 1736 Labbé/Guillon receipt remains index-card-level, and the two 1735 note records remain card-level direction reports');
