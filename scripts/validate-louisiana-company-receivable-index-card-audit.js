@@ -62,6 +62,7 @@ function verifyEntry(e) {
   assert.equal(claim.liability_adjudicated, false);
   assert.equal(claim.payment_verified, false);
   assert.equal(claim.relation_to_doc_024, 'not established; no explicit decree cross-reference');
+  assert(claim.source_ids.includes(e.document === 'doc-031' ? 'src-lcd-1735-aug-promissory-index' : 'src-lcd-1735-sep-promissory-index'));
   const row = ledger.find(x => x.document === e.document); assert(row, e.id + ': liability review row missing');
   assert.equal(row.review, 'index_card_transcribed_manuscript_images_examined_not_transcribed');
   for (const field of ['paid','transfer','liable']) assert.equal(row[field], null);
