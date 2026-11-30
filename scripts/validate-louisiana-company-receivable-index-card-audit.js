@@ -73,6 +73,7 @@ function verifyEntry(e) {
   assert.equal(event.date, e.date);
   assert.equal(event.status, 'documented');
   assert.equal(event.verification, 'reviewed');
+  assert(event.sources.includes(e.document === 'doc-031' ? 'src-lcd-1735-aug-promissory-index' : 'src-lcd-1735-sep-promissory-index'));
   assert.deepEqual(event.entities, ['ent-compagnie-indes-france']);
   assert(cases.get('retrocession1731')?.events.includes(event.id));
   assert(!flows.some(f => (f.sources || []).some(id => sourceIds.includes(id))), 'Index-card receivable evidence cannot create a financial flow');
