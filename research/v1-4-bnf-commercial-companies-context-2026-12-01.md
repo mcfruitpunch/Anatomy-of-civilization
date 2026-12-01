@@ -14,7 +14,7 @@ The page describes early-modern companies as legal persons capable of borrowing,
 
 ## Digital retrieval check
 
-The BnF France-Amériques “Compagnie des Indes” collection page links its entry for the 24 February 1731 debt decree to Gallica ARK `btv1b8602624n`, labelled as a 1733 printing. The portal route and title were rechecked. Direct Gallica page/image/PDF retrieval through this research interface returned access errors (403), so the scan remains unread.
+The BnF France-Amériques “Compagnie des Indes” collection page links its entry for the 24 February 1731 debt decree to Gallica ARK `btv1b8602624n`, labelled as a 1733 printing. The portal route and title were rechecked. Direct Gallica page/image/PDF requests were inaccessible through this retrieval interface; it did not return a readable scan or a reliably exposed HTTP status code in this run, so the scan remains unread.
 
 A BnF Catalogue général search result also identifies a 1731 Imprimerie royale printing of the act dated 24 February 1731, but this search result did not yield a stable individual notice permalink in this run. It remains catalogue-level evidence, not a verified text.
 
