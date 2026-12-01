@@ -26,7 +26,7 @@ assert.equal(extract.event, eventId);
 assert.equal(extract.case, caseId);
 assert.deepEqual(extract.reported_numbers, [], 'context source must not import unverified numerical claims');
 assert.match(extract.limitations, /not the original 1731 debt decree/i);
-assert.match(extract.limitations, /No original folios were examined/i);
+assert.match(extract.limitations, /Original folios were not examined/i);
 assert.match(extract.limitations, /scholarly interpretation/i);
 assert.match(extract.limitations, /not direct testimony/i);
 assert.match(extract.paraphrase, /legal persons able to borrow, own property and sue/i);
