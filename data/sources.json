@@ -1934,5 +1934,16 @@
     "url": "https://www.lacolonialdocs.org/post/9/access",
     "locator": "Access guide checked 30 Nov 2026: the project states there is no comprehensive index; WPA Black Books cover most documents with summaries/translations; LHQ is available online to members and in person at the LHC Reading Room; reading-room access information provided. Access details do not establish that a specific document has been transcribed or read.",
     "reviewed": true
+  },
+  {
+    "id": "src-bnf-desbarats-commercial-companies-2021",
+    "type": "institutional_scholarly_context",
+    "title": "Commercial Companies (Compagnies de commerce)",
+    "author": "Catherine Desbarats, McGill University",
+    "year": 2021,
+    "publisher": "Bibliothèque nationale de France, Patrimoines Partagés — France-Amériques",
+    "url": "https://heritage.bnf.fr/france-ameriques/en/commercial-companies",
+    "locator": "Page opened 1 December 2026; publication May 2021. Desbarats' institutional scholarly overview: company legal-person status and powers (including borrowing, owning property, and suing); monopolies, state powers and colonial responsibilities; the Company of the Indies' fiscal/monetary functions and Louisiana governance; and the author's interpretation of imperial expansion, colonial violence and enslaved mortality. General contextual synthesis only—not the 24 February 1731 debt decree's clauses or payment evidence.",
+    "reviewed": true
   }
 ]
