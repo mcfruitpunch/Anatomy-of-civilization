@@ -1945,5 +1945,27 @@
     "url": "https://heritage.bnf.fr/france-ameriques/en/commercial-companies",
     "locator": "Page opened 1 December 2026; publication May 2021. Desbarats' institutional scholarly overview: company legal-person status and powers (including borrowing, owning property, and suing); monopolies, state powers and colonial responsibilities; the Company of the Indies' fiscal/monetary functions and Louisiana governance; and the author's interpretation of imperial expansion, colonial violence and enslaved mortality. General contextual synthesis only—not the 24 February 1731 debt decree's clauses or payment evidence.",
     "reviewed": true
+  },
+  {
+    "id": "src-bnf-gallica-alto-api",
+    "type": "official_api_documentation",
+    "title": "Gallica API documentation: printed-document OCR in ALTO format",
+    "author": "Bibliothèque nationale de France",
+    "year": null,
+    "publisher": "BnF API et jeux de données",
+    "url": "https://api.bnf.fr/fr/api-document-de-gallica",
+    "locator": "Section 'OCR': RequestDigitalElement endpoint accepts the digital document ARK identifier and page number and returns ALTO XML OCR. This documents a retrieval method; it does not establish that OCR exists or is accurate for the 1733 debt decree.",
+    "reviewed": true
+  },
+  {
+    "id": "src-bnf-gallica-alto-request-2026-12-02",
+    "type": "digital_access_attempt",
+    "title": "Attempted Gallica ALTO OCR request for the 1733 printing of the 24 February 1731 Louisiana Company-debt decree",
+    "author": "Research access log",
+    "year": 2026,
+    "publisher": "BnF Gallica RequestDigitalElement endpoint",
+    "url": "https://gallica.bnf.fr/RequestDigitalElement?O=btv1b8602624n&E=ALTO&Deb=1",
+    "locator": "Attempted 2 December 2026 through the available web retrieval interface; the interface returned an internal accessibility error and no ALTO XML or page text. This is not an HTTP status from BnF and does not establish that the endpoint itself is unavailable.",
+    "reviewed": true
   }
 ]
