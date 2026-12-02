@@ -38,3 +38,8 @@ If OCR is obtained, it must be labelled machine OCR and checked against complete
 Issue #24 remains open. The highest-priority task is still to obtain both pages of the 24 February 1731 debt act in a readable form, transcribe and collate the 1731 Imprimerie royale and 1733 Saugrain–Prault witnesses, then map legal roles from clauses. Actual payment must be corroborated separately by receipts or ledger entries.
 
 Sources: [BnF Gallica API documentation](https://api.bnf.fr/fr/api-document-de-gallica); [BnF France-Amériques Compagnie des Indes collection](https://heritage.bnf.fr/france-ameriques/en/compagnie-indes); [Columbia Law Library catalogue record 1505745](https://pegasus.law.columbia.edu/record/1505745).
+
+
+## Fresh catalogue result check (2 December 2026)
+
+A fresh BnF Catalogue général result for the France. Conseil d'État author filter again returned entry 39 as **[Acte. 1731-02-24. Versailles]**, titled *Arrest du Conseil… concernant le payement des dettes de la compagnie des Indes à la Louisiane*, publisher **Impr. royale**, publication year **1731**. The result-list URL is a filtered search, not a stable item-level notice, and no page image was opened. This confirms the catalogue-level bibliographic description only; it does not add the operative text or resolve the debt decree.
