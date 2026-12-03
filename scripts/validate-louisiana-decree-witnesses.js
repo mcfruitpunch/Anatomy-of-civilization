@@ -44,6 +44,7 @@ function verify(w) {
     'collection_page_opened_item_linked_to_gallica_ark',
     'http_403_forbidden',
     'search_result_metadata_observed_direct_page_open_502',
+    'request_unavailable_in_research_interface',
     'microform_facsimile_opened_and_three_printed_pages_visually_examined'
   ]);
   const allowedLevels = new Set(['catalogue_metadata_only', 'access_error_no_document_text', 'primary_print_facsimile_text_examined']);
