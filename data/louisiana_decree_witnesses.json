@@ -78,18 +78,21 @@
     "source_ids": [
       "src-bnf-1733-company-debts",
       "src-columbia-1731-debt-printed-1733",
-      "src-bnf-company-indes-collection-context"
+      "src-bnf-company-indes-collection-context",
+      "src-bnf-gallica-alto-api",
+      "src-bnf-gallica-alto-request-2026-12-02"
     ],
     "locator": "BnF Gallica ark:/12148/btv1b8602624n; Columbia Law Library record 1505745, Paris Veuve Saugrain and Pierre Prault, 1733, 2 pp. Columbia record also lists LLMC1338688796, OCLC 27416388, and Wroth & Annan no. 1214.",
-    "access_limitation": "Gallica ark original-page fetch returned HTTP 403 on 31 October 2026; Columbia bibliographic record consulted (which identifies an LLMC resource); the LLMC item itself and all operative text were not examined.",
+    "access_limitation": "Gallica ark original-page fetch returned HTTP 403 on 31 October 2026; Columbia bibliographic record consulted (which identifies an LLMC resource); the LLMC item itself and all operative text were not examined. BnF's official Gallica API documentation describes a page-level ALTO OCR endpoint. On 2 December 2026, an attempted page-1 request through the available web retrieval interface returned an internal accessibility error before any ALTO XML or text was obtained. This is a retrieval-interface failure, not a confirmed BnF HTTP error; no OCR or printed page was examined.",
     "retrieval_identifiers": [
       "Gallica ark:/12148/btv1b8602624n",
       "Columbia Law Library record 1505745",
       "LLMC1338688796",
       "OCLC 27416388",
-      "Wroth & Annan, Acts of French Royal Administration, no. 1214"
+      "Wroth & Annan, Acts of French Royal Administration, no. 1214",
+      "BnF Gallica RequestDigitalElement ALTO page-1 request: https://gallica.bnf.fr/RequestDigitalElement?O=btv1b8602624n&E=ALTO&Deb=1"
     ],
-    "next_access_action": "Request a legible reproduction of both pages of the 1733 Saugrain–Prault printing through BnF/Gallica or Columbia Law/LLMC; transcribe operative clauses with page and edition; compare with the 1731 royal printing.",
+    "next_access_action": "Retry the documented BnF Gallica RequestDigitalElement ALTO request through a direct browser/client or authenticated institutional access; if OCR is returned, compare it against legible page images and record OCR separately from visual transcription. Request the complete two-page reproduction through BnF or Columbia/LLMC if the endpoint remains inaccessible.",
     "access_attempts": [
       {
         "attempted_on": "2026-11-10",
@@ -113,6 +116,14 @@
         "url": "https://pegasus.law.columbia.edu/record/1505745",
         "outcome": "search_result_metadata_observed_direct_page_open_502",
         "content_level": "catalogue_metadata_only",
+        "text_examined": false
+      },
+      {
+        "attempted_on": "2026-12-02",
+        "institution": "Bibliothèque nationale de France, Gallica RequestDigitalElement ALTO OCR endpoint",
+        "url": "https://gallica.bnf.fr/RequestDigitalElement?O=btv1b8602624n&E=ALTO&Deb=1",
+        "outcome": "request_unavailable_in_research_interface",
+        "content_level": "access_error_no_document_text",
         "text_examined": false
       }
     ]

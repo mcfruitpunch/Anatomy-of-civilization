@@ -44,6 +44,7 @@ function verify(w) {
     'collection_page_opened_item_linked_to_gallica_ark',
     'http_403_forbidden',
     'search_result_metadata_observed_direct_page_open_502',
+    'request_unavailable_in_research_interface',
     'microform_facsimile_opened_and_three_printed_pages_visually_examined'
   ]);
   const allowedLevels = new Set(['catalogue_metadata_only', 'access_error_no_document_text', 'primary_print_facsimile_text_examined']);
@@ -83,6 +84,12 @@ assert(debt.every(w => w.act_date === '1731-02-24'), '1733 printing must not bec
 assert(debt.every(w => w.access_attempts.length > 0), 'Both debt-decree witnesses need dated access-attempt records');
 assert(debt.every(w => !w.operative_clauses_read && !w.legal_debtor_verified && !w.payment_verified), 'Debt decree must remain unread and financially unassigned');
 assert(debt[1].source_ids.includes('src-bnf-company-indes-collection-context'), 'BnF curated access route missing from 1733 witness provenance');
+const altoAttempt = debt[1].access_attempts.find(a => a.attempted_on === '2026-12-02');
+assert(altoAttempt, 'New BnF ALTO OCR retrieval attempt must be dated and retained');
+assert.equal(altoAttempt.outcome, 'request_unavailable_in_research_interface', 'Interface failure must not be reported as a BnF HTTP status');
+assert.equal(altoAttempt.text_examined, false, 'Failed OCR request cannot be promoted to page examination');
+assert(debt[1].source_ids.includes('src-bnf-gallica-alto-api'), 'Official BnF OCR API documentation must be cited');
+assert(debt[1].source_ids.includes('src-bnf-gallica-alto-request-2026-12-02'), 'Exact failed request provenance must be cited');
 for (const field of ['operative_clauses_read', 'legal_debtor_verified', 'payment_verified']) assert.throws(() => verify({...debt[0], [field]: true}));
 assert.throws(() => verify({...debt[1], act_date: '1733-02-24'}));
 assert.throws(() => verify({...debt[1], review_level: 'original_clauses_transcribed'}));
