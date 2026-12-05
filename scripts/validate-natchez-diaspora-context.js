@@ -28,7 +28,8 @@ const study = cases.get('retrocession1731');
 const interpretation = study.interpretations.find(i=>i.label==='Natchez dispersal is not extinction or consent');
 assert(interpretation && interpretation.status==='supported interpretation');
 assert.deepEqual(interpretation.sources,['src-smyth-natchez-diaspora-2016','src-natchez-nation-official']);
-assert(/not extinct/.test(interpretation.claim) && /not.*consented/.test(interpretation.claim);
+assert(/cannot be treated as evidence that Natchez people became extinct or consented/.test(interpretation.claim),
+  'Do not turn colonial dispersal into extinction or consent');
 assert(/does not establish individual genealogy/.test(interpretation.claim));
 assert(study.consequences_sources.includes('src-smyth-natchez-diaspora-2016'));
 assert(!flows.some(f=>(f.sources||[]).includes('src-smyth-natchez-diaspora-2016')),
