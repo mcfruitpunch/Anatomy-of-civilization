@@ -35,7 +35,7 @@ assert(!flows.some(f=>(f.sources||[]).includes('src-smyth-natchez-diaspora-2016'
   'Diaspora/community-context sources cannot create a financial flow');
 function verifyClaim(claim) {
   assert(/does not establish individual genealogy/.test(claim), 'Genealogy boundary missing');
-  assert(!/individual [A-Z][a-z]+ is descended/.test(claim), 'No individual descent claim');
+  assert(!/individual [A-Z][a-z]+ is descended/i.test(claim), 'No individual descent claim');
 }
 verifyClaim(interpretation.claim);
 assert.throws(()=>verifyClaim(interpretation.claim+' Individual John is descended from the Great Sun.'));
