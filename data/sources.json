@@ -1767,7 +1767,7 @@
     "year": 2023,
     "publisher": "Natchez Nation",
     "url": "https://natcheznation.org/",
-    "locator": "Official homepage, opened 24 November 2026, lines 8–11: the Nation identifies itself as a sovereign Native American tribe in Notchietown, Oklahoma, describes its traditional government, and states that its history extends before and after its period of interaction with the French. Contemporary community self-description; not a direct account of the 1729–1731 conflict.",
+    "locator": "Natchez Nation official homepage, opened 5 December 2026, main content: identifies the Nation as a sovereign Native American tribe currently located in Notchietown, Oklahoma, describes its traditional government (two chiefs and four clan mothers), and states that Natchez history extends before and after interaction with the French. Contemporary community self-description; not a direct narrative of the 1729–1731 conflict.",
     "reviewed": true
   },
   {
@@ -1966,6 +1966,17 @@
     "publisher": "BnF Gallica RequestDigitalElement endpoint",
     "url": "https://gallica.bnf.fr/RequestDigitalElement?O=btv1b8602624n&E=ALTO&Deb=1",
     "locator": "Attempted 2 December 2026 through the available web retrieval interface; the interface returned an internal accessibility error and no ALTO XML or page text. This is not an HTTP status from BnF and does not establish that the endpoint itself is unavailable.",
+    "reviewed": true
+  },
+  {
+    "id": "src-smyth-natchez-diaspora-2016",
+    "type": "doctoral_dissertation_abstract_with_natchez_oral_history_method",
+    "title": "The Natchez Diaspora: A History of Indigenous Displacement and Survival in the Atlantic World",
+    "author": "Edward Glenn Smyth",
+    "year": 2016,
+    "publisher": "University of California, Santa Cruz",
+    "url": "https://escholarship.org/uc/item/05k3f9xj",
+    "locator": "UC eScholarship repository abstract, opened 5 December 2026: argues that the 1731 defeat began a Natchez diaspora rather than ending Natchez history; states that the dissertation uses French and English sources and oral history collected by the author with contemporary Natchez communities in Oklahoma and South Carolina. Dissertation PDF and underlying oral-history recordings/transcripts were not examined; this source supports only the abstract's summary and stated method.",
     "reviewed": true
   }
 ]

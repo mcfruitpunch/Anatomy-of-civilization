@@ -899,7 +899,8 @@
       "src-natchez-nation-official",
       "src-nps-natchez-history",
       "src-zay-1892-louisiana-card-money-1744-recall",
-      "src-surrey-1916-louisiana-card-money-implementation-1735-1746"
+      "src-surrey-1916-louisiana-card-money-implementation-1735-1746",
+      "src-smyth-natchez-diaspora-2016"
     ],
     "interpretations": [
       {
@@ -1013,6 +1014,15 @@
         "sources": [
           "src-lcd-fontaine-promissory-note-1731",
           "src-surrey-1916-louisiana-commerce-1735"
+        ]
+      },
+      {
+        "label": "Natchez dispersal is not extinction or consent",
+        "claim": "The Company's and French colonial records describe conquest, dispersal and control from administrative perspectives. Smyth's 2016 dissertation abstract instead frames the post-1731 history as a Natchez diaspora and survival, based on French and English sources and oral history collected with contemporary Natchez communities in Oklahoma and South Carolina. The Natchez Nation's own current website identifies a sovereign Natchez Nation in Oklahoma. Thus colonial descriptions of dispersal or loss of homeland cannot be treated as evidence that Natchez people became extinct or consented to French territorial claims. This broad continuity claim does not establish individual genealogy, one uniform Natchez community, or uninterrupted identity of a particular historical institution.",
+        "status": "supported interpretation",
+        "sources": [
+          "src-smyth-natchez-diaspora-2016",
+          "src-natchez-nation-official"
         ]
       }
     ],
