@@ -920,10 +920,11 @@
     "type": "indigenous_nation",
     "name": "Natchez Nation and Natchez descendant communities",
     "years": "continuing",
-    "description": "Living Natchez community. The Natchez Nation's official website identifies it as a sovereign Native American tribe in Oklahoma and describes a modern history following French interaction. Colonial French accounts of dispersal, warfare or territorial control must not be treated as evidence that Natchez people ceased to exist or consented to colonial claims.",
+    "description": "Living Natchez community and descendant communities. The Natchez Nation's official current self-description identifies a sovereign Natchez Nation in Oklahoma and describes a modern history following French interaction. Smyth's 2016 dissertation abstract frames the aftermath of 1731 as diaspora and survival, using French/English records and oral history collected with contemporary Natchez communities in Oklahoma and South Carolina. These sources support continuing Natchez presence, but do not prove individual descent, a single uniform community, or uninterrupted identity of a specific political institution. Colonial accounts of dispersal or territorial control must not be treated as evidence that Natchez people ceased to exist or consented to colonial claims.",
     "sources": [
       "src-natchez-nation-official",
-      "src-nps-natchez-history"
+      "src-nps-natchez-history",
+      "src-smyth-natchez-diaspora-2016"
     ],
     "verification": "reviewed"
   },
