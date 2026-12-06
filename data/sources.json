@@ -1712,7 +1712,7 @@
     "year": null,
     "publisher": "The Historic New Orleans Collection",
     "url": "https://surrey.hnoc.org/full_notice.php?id_document=7589",
-    "locator": "Surrey Calendar item 7589; abstract [2 September 1732], 5 pp.; AC C 13c, 1:41 (updated citation ANOM, C 13c, 1:41). HNOC marks the date as estimated. Cross-citation: Library of Congress, Center for Louisiana Studies; microfilm field names Library of Congress, Center for Louisiana Studies and HNOC. The abstract says the memoir concerns an amount due the French treasury by the Company of the Indies because of retrocession. Original five pages not examined.",
+    "locator": "Surrey Calendar item 7589; abstract [2 September 1732], 5 pp.; AC C 13c, 1:41 (updated citation ANOM, C 13c, 1:41). HNOC marks the date as estimated. Cross-citation: Library of Congress, Center for Louisiana Studies; microfilm field names Library of Congress, Center for Louisiana Studies and HNOC. The abstract says the memoir concerns an amount due the French treasury by the Company of the Indies because of retrocession. Original five pages not examined. Tulane's guide adds a separate microfilm route: Louisiana colonial records project, microfilm 2010-1206, reels 66–69 listed for C13C1–C13C4–5 (Paris-to-Louisiana). The guide does not map C13c vol.1 folio 41 to a specific reel/frame; original memoir remains unread.",
     "reviewed": true
   },
   {
@@ -1723,7 +1723,7 @@
     "year": null,
     "publisher": "The Historic New Orleans Collection",
     "url": "https://surrey.hnoc.org/full_notice.php?id_document=8981",
-    "locator": "Surrey Calendar item 8981; [20 April 1735], 19 pp.; AC C 13c, 1:318 (updated citation ANOM, C 13c, 1:318). Document type: answer. HNOC cross-cites Library of Congress, Center for Louisiana Studies and lists microfilm there and at HNOC. The abstract describes a reply to a memoir from the Council of Louisiana about reducing by one-half the Company's outstanding debts in Louisiana. Original 19 pages not examined; debt direction and outcome remain unresolved.",
+    "locator": "Surrey Calendar item 8981; [20 April 1735], 19 pp.; AC C 13c, 1:318 (updated citation ANOM, C 13c, 1:318). Document type: answer. HNOC cross-cites Library of Congress, Center for Louisiana Studies and lists microfilm there and at HNOC. The abstract describes a reply to a memoir from the Council of Louisiana about reducing by one-half the Company's outstanding debts in Louisiana. Original 19 pages not examined; debt direction and outcome remain unresolved. Tulane's guide adds a separate microfilm route: Louisiana colonial records project, microfilm 2010-1206, reels 66–69 listed for C13C1–C13C4–5 (Paris-to-Louisiana). The guide does not map C13c vol.1 folio 318 to a specific reel/frame; original reply remains unread.",
     "reviewed": true
   },
   {
@@ -1977,6 +1977,17 @@
     "publisher": "University of California, Santa Cruz",
     "url": "https://escholarship.org/uc/item/05k3f9xj",
     "locator": "UC eScholarship repository abstract, opened 5 December 2026: argues that the 1731 defeat began a Natchez diaspora rather than ending Natchez history; states that the dissertation uses French and English sources and oral history collected by the author with contemporary Natchez communities in Oklahoma and South Carolina. Dissertation PDF and underlying oral-history recordings/transcripts were not examined; this source supports only the abstract's summary and stated method.",
+    "reviewed": true
+  },
+  {
+    "id": "src-tulane-louisiana-c13c-microfilm-route",
+    "type": "university_library_microfilm_finding_guide",
+    "title": "Tulane University Libraries, Louisiana colonial records microfilm guide (C13C series)",
+    "author": "Tulane University Libraries",
+    "year": null,
+    "publisher": "Tulane University Libraries",
+    "url": "https://libguides.tulane.edu/c.php?g=528385&p=3612964",
+    "locator": "Research guide entry for 'The Louisiana colonial records project' (microfilm 2010-1206): identifies reels 66–69 as C13C1 through C13C4–5, Paris-to-Louisiana correspondence. This provides a second institutional retrieval route for ANOM C 13c vol.1, including HNOC calendar folios 41 (item 7589, estimated 2 Sep 1732) and 318 (item 8981, 20 Apr 1735). The guide does not give folio-to-reel/frame mapping; do not assign either folio to a specific reel without consulting reel inventories. Guide/catalogue only; no microfilm frames or original letters examined.",
     "reviewed": true
   }
 ]
