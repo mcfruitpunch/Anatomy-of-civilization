@@ -40,5 +40,25 @@
     "potential_match_reason": "The university's inventory lists ANOM A 23 on reel 574; HNOC calendar identifies the 30 March 1735 ordinance as A 23:118. This is a candidate route, not a verified reel image.",
     "limitation": "Finding aid and calendar inspected, not the original ordinance or microfilm. A catalogue's commodity price summary cannot establish actual payments, corporate liability or a link to the February 1731 decree.",
     "next_action": "Ask UL Lafayette Special Collections to locate ANOM A 23:118 on Collection 329 reel 574 and provide only the three-page 30 March 1735 ordinance with frame/page references."
+  },
+  {
+    "id": "route-hnoc-loc-1735-a23-118",
+    "document": "doc-030",
+    "act_date": "1735-03-30",
+    "original_archive_locator": "ANOM A 23:118; HNOC Surrey Calendar item 8949",
+    "microfilm_collection": "Library of Congress, Center for Louisiana Studies, and The Historic New Orleans Collection (microfilm copies listed by HNOC)",
+    "reel": null,
+    "inventory_scope": "Three-page New Orleans Superior Council ordinance; HNOC catalog lists microfilm copies but no individual reel/frame",
+    "source_ids": [
+      "src-hnoc-1735-company-debts-commodities",
+      "src-surrey-1916-louisiana-commerce-1735"
+    ],
+    "access_level": "calendar_microfilm_custody_lead",
+    "document_on_reel_verified": false,
+    "specific_frame_verified": false,
+    "original_text_read": false,
+    "potential_match_reason": "HNOC item 8949 identifies the exact 30 March 1735 ordinance and ANOM A 23:118, states a three-page extent, and lists microfilm at the Library of Congress, Center for Louisiana Studies, and HNOC. This is an institutional retrieval route, not proof that a specific copy or frame was located.",
+    "limitation": "The HNOC calendar abstract and Surrey 1916 discussion were examined; specific microfilm custody, reel/frame and the original French text remain unverified because no copy-specific inventory or image was examined. Exact rates, measures, legal wording, deliveries, debt reductions and payments remain unverified. The route does not establish any link to the 24 February 1731 debt decree.",
+    "next_action": "Request the three-page ANOM A 23:118 item from the Library of Congress/Center for Louisiana Studies or HNOC, with microfilm reel and frame identifiers. Compare the French ordinance against Surrey 1916, pp. 185–186; transcribe its commodity/rate schedule and distinguish permitted acceptance prices from actual delivery, credit, settlement or payment."
   }
 ]
