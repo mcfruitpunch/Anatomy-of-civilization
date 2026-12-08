@@ -1989,5 +1989,27 @@
     "url": "https://libguides.tulane.edu/c.php?g=528385&p=3612964",
     "locator": "Research guide entry for 'The Louisiana colonial records project' (microfilm 2010-1206): identifies reels 66–69 as C13C1 through C13C4–5, Paris-to-Louisiana correspondence. This provides a second institutional retrieval route for ANOM C 13c vol.1, including HNOC calendar folios 41 (item 7589, estimated 2 Sep 1732) and 318 (item 8981, 20 Apr 1735). The guide does not give folio-to-reel/frame mapping; do not assign either folio to a specific reel without consulting reel inventories. Guide/catalogue only; no microfilm frames or original letters examined.",
     "reviewed": true
+  },
+  {
+    "id": "src-anom-louisiana-c13-irel-digital-inventory",
+    "type": "archival_finding_aid",
+    "title": "Colonies françaises d’Amérique du Nord (Nouvelle-France) — ANOM research guide",
+    "author": "Archives nationales d’outre-mer",
+    "year": null,
+    "publisher": "Ministère de la Culture",
+    "url": "https://archives-nationales-outre-mer.culture.gouv.fr/faire-une-recherche/colonies-francaises-d-amerique-du-nord-nouvelle-france",
+    "locator": "In the section “La présence coloniale sur place,” the official guide states that Louisiana (1675–1819) images are consulted through a dedicated IREL inventory (direct inventory link: https://recherche-anom.culture.gouv.fr/archives/archives/fonds/FRANOM_00016_1/view:fonds/n:100). The guide describes colonial incoming correspondence as including memoirs, reports, local decisions and financial statements; its Indigenous-history section explicitly warns that colonial-source producer bias requires critical reading. This is a series-level access route, not an item-level description of C13c vol. 1 fols. 41 or 318.",
+    "reviewed": true
+  },
+  {
+    "id": "src-francearchives-col-c13c4-digitized-notice",
+    "type": "archival_digital_item_locator",
+    "title": "COL C13 C 4 — Secrétariat d’État à la Marine, Correspondance à l’arrivée de la Louisiane",
+    "author": "FranceArchives; Archives nationales d’outre-mer",
+    "year": null,
+    "publisher": "FranceArchives",
+    "url": "https://francearchives.gouv.fr/facomponent/ea463c74391f7966db0c45c5e915e6e766d1c31c",
+    "locator": "FranceArchives record for COL C13 C 4 includes a “Consulter le document numérisé” link. This is volume 4, not COL C13 C 1 fols. 41 or 318; it corroborates a digitized-document pathway within the C13 C series but is not a witness to either target document.",
+    "reviewed": true
   }
 ]

@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "purpose": "Track official ANOM IREL access routes for two HNOC-indexed C13c correspondence records; a series-level digitization notice or automated access error is not proof that either target folio was located, opened, or transcribed.",
+  "official_inventory_url": "https://recherche-anom.culture.gouv.fr/archives/archives/fonds/FRANOM_00016_1/view:fonds/n:100",
+  "entries": [
+    {
+      "id": "anom-irel-c13c1-f41-1732",
+      "document": "doc-040",
+      "archive_reference": "ANOM, COL C13 C 1, fol. 41",
+      "hnoc_surrey_item": 7589,
+      "date": "1732-09-02",
+      "date_precision": "estimated_by_hnoc",
+      "page_extent": 5,
+      "source_ids": [
+        "src-anom-louisiana-c13-irel-digital-inventory",
+        "src-francearchives-col-c13c4-digitized-notice",
+        "src-hnoc-1732-company-treasury-memo"
+      ],
+      "series_level_digitization_confirmed": true,
+      "target_item_matched": false,
+      "image_opened": false,
+      "original_text_read": false,
+      "automated_access_attempt": {
+        "date": "2026-12-08",
+        "action": "Opened the dedicated Louisiana IREL inventory link from the official ANOM research guide.",
+        "result": "The web retrieval interface returned an Access Denied page (error code 9e4edb5b6b850c41).",
+        "interpretation": "Tool-side access denial; not evidence that the inventory or images are unavailable to human researchers."
+      },
+      "limitations": "HNOC item 7589 gives an estimated date and catalogue abstract only. The official ANOM guide describes digitized Louisiana C13-series images, but the exact C13 C 1 folio 41 item has not been located in IREL. FranceArchives COL C13 C 4 is a different volume and only corroborates the digitized-document pathway. No image or French text was examined.",
+      "next_action": "Open the official IREL inventory in a normal browser or through institutional access; identify COL C13 C 1, folio 41, capture its stable item/view identifier and page sequence, then transcribe the five pages. If the item cannot be located, request a targeted reproduction from ANOM."
+    },
+    {
+      "id": "anom-irel-c13c1-f318-1735",
+      "document": "doc-041",
+      "archive_reference": "ANOM, COL C13 C 1, fol. 318",
+      "hnoc_surrey_item": 8981,
+      "date": "1735-04-20",
+      "date_precision": "catalogue_date",
+      "page_extent": 19,
+      "source_ids": [
+        "src-anom-louisiana-c13-irel-digital-inventory",
+        "src-francearchives-col-c13c4-digitized-notice",
+        "src-hnoc-1735-company-half-debt-reply"
+      ],
+      "series_level_digitization_confirmed": true,
+      "target_item_matched": false,
+      "image_opened": false,
+      "original_text_read": false,
+      "automated_access_attempt": {
+        "date": "2026-12-08",
+        "action": "Opened the dedicated Louisiana IREL inventory link from the official ANOM research guide.",
+        "result": "The web retrieval interface returned an Access Denied page (error code 9e4edb5b6b850c41).",
+        "interpretation": "Tool-side access denial; not evidence that the inventory or images are unavailable to human researchers."
+      },
+      "limitations": "HNOC item 8981 identifies a 19-page reply but supplies a catalogue abstract, not the text. The official ANOM guide describes digitized Louisiana C13-series images, but the exact C13 C 1 folio 318 item has not been located in IREL. FranceArchives COL C13 C 4 is a different volume and only corroborates the digitized-document pathway. No image or French text was examined.",
+      "next_action": "Open the official IREL inventory in a normal browser or through institutional access; identify COL C13 C 1, folio 318, capture its stable item/view identifier and page sequence, then transcribe the 19 pages. If the item cannot be located, request a targeted reproduction from ANOM."
+    }
+  ]
+}
