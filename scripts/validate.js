@@ -205,6 +205,7 @@ require('./validate-louisiana-decree-witnesses.js');
 require('./validate-louisiana-decree-custody-leads.js');
 require('./validate-louisiana-decree-custody-scope-audit.js');
 require('./validate-louisiana-archive-access-routes.js');
+require('./validate-louisiana-c13c-irel-access.js');
 require('./validate-louisiana-human-context.js');
 require('./validate-louisiana-card-money.js');
 require('./validate-louisiana-card-money-implementation.js');
