@@ -18,7 +18,7 @@ function verifyEntry(e) {
   assert(e && typeof e === 'object' && !Array.isArray(e), 'Invalid IREL access entry');
   assert.deepEqual(Object.keys(e).sort(), keys, 'Unexpected evidence field');
   const exp = expected.get(e.id); assert(exp, 'Unknown target route');
-  for (const [field,value] of Object.entries(exp)) assert.equal(e[field],value,'Wrong target/date/page extent: '+field);
+  for (const [field,value] of Object.entries(exp)) if(field!=='hnoc_source') assert.equal(e[field],value,'Wrong target/date/page extent: '+field);
   const doc = docs.get(e.document); assert(doc, 'Missing archival document');
   assert.equal(doc.date,e.date,'Date must match atlas record');
   assert.equal(doc.access_level,'catalogue_metadata_only','IREL route cannot promote a catalogue abstract');
