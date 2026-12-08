@@ -30,8 +30,8 @@ function verifyEntry(e) {
     assert(s && s.reviewed===true && /^https:\/\//.test(s.url) && s.locator,'Missing reviewed source '+id);
   }
   assert.equal(audit.official_inventory_url,'https://recherche-anom.culture.gouv.fr/archives/archives/fonds/FRANOM_00016_1/view:fonds/n:100');
-  assert(/C13-series/i.test(sources.get('src-anom-louisiana-c13-irel-digital-inventory').locator));
-  assert(/different volume/i.test(sources.get('src-francearchives-col-c13c4-digitized-notice').locator));
+  assert(/Louisiana \(1675–1819\)/.test(sources.get('src-anom-louisiana-c13-irel-digital-inventory').locator) && /IREL inventory/i.test(sources.get('src-anom-louisiana-c13-irel-digital-inventory').locator));
+  assert(/volume 4/i.test(sources.get('src-francearchives-col-c13c4-digitized-notice').locator) && /not COL C13 C 1/i.test(sources.get('src-francearchives-col-c13c4-digitized-notice').locator));
   const a=e.automated_access_attempt; assert(a && typeof a==='object' && !Array.isArray(a));
   assert.deepEqual(Object.keys(a).sort(),attemptKeys,'Unexpected access-attempt field');
   assert.equal(a.date,'2026-12-08');
