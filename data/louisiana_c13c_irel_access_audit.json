@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "purpose": "Track official ANOM IREL access routes for two HNOC-indexed C13c correspondence records without mistaking a series-level digitization notice or automated access error for examination of the target folios.",
+  "purpose": "Track official ANOM IREL access routes for two HNOC-indexed C13c correspondence records; a series-level digitization notice or automated access error is not proof that either target folio was located, opened, or transcribed.",
   "official_inventory_url": "https://recherche-anom.culture.gouv.fr/archives/archives/fonds/FRANOM_00016_1/view:fonds/n:100",
   "entries": [
     {
