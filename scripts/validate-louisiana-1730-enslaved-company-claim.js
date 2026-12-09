@@ -38,7 +38,7 @@ assert(extract.limitations.includes('not a verified payment'));
 assert(extract.limitations.includes('not evidence of voluntary entry into slavery'));
 const rate = extract.reported_numbers.find(x => x.value === 100 && x.unit === 'livres_as_written');
 assert(rate && /not evidence.*paid|not evidence.*payment/i.test(rate.meaning), '100 livres is a prescribed legal amount, not an observed payment');
-assert(event.summary.includes('not proof') && event.summary.includes('not verified'));
+assert(event.summary.includes('not proof') && event.summary.includes('unverified'));
 assert(study.events.includes(eventId));
 assert(study.summary_sources.includes(sourceId) && study.consequences_sources.includes(sourceId));
 assert(study.entities.includes(entityId));
