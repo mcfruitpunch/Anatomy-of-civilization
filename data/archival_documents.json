@@ -880,5 +880,25 @@
     "entities": [
       "ent-french-superior-council-la"
     ]
+  },
+  {
+    "id": "doc-047",
+    "date": "1730-04-22",
+    "place": "New Orleans, Province of Louisiana",
+    "title": "Superior Council ordinance on enslaved people held without lawful title and Company claims",
+    "document_kind": "published_transcription_of_superior_council_ordinance",
+    "access_level": "historical_edited_text_not_original",
+    "reference": "Heloise H. Cruzat, “Cabildo Archives I,” Louisiana Historical Quarterly 3.1 (1920), pp. 71–99, document III; online edition at Louisiana Anthology. The French text dates the ordinance 22 April 1730.",
+    "established": "The published French transcription states that the Superior Council considered cases in which people described in the ordinance as enslaved Black or Indigenous persons were held without title. It says that where their acquisition had not been paid, they were hypothecated to the Company; where paid, they belonged to the deceased master's successors. The ordinance ordered surrender of persons held without title within fifteen days and prescribed a 100-livre-per-person amount in a specific recovery process for people acquired through trade with Indigenous people, with a prohibition on demanding more. This is a published transcription of a legal text, not proof that the orders or payments were carried out.",
+    "limitations": "The original manuscript was not examined. The online anthology reproduces a French transcription and English translation attributed to Heloise H. Cruzat; Henry P. Dart's introduction says the originals were in the Louisiana Historical Society archives at the Cabildo unless otherwise noted and acknowledges difficulties in amateur copying and translation. The source page's metadata gives 2007, while other material from the same LHQ 3.1 identifies that issue as 1920; the exact page of document III and present-day manuscript cote/custody remain unverified. The ordinance applies to specified custody and title circumstances, not all enslaved people or all Company debts. Its claim that some people came 'of their own accord' is the colonial court's wording, not evidence of consent. No individuals, Indigenous nation beyond the text's mention of Choctaw trade, actual delivery, ransom payment, Company collection, or relation to the 24 February 1731 decree is established.",
+    "sources": [
+      "src-cruzat-cabildo-1730-company-claim"
+    ],
+    "entities": [
+      "ent-french-superior-council-la",
+      "ent-compagnie-indes-france",
+      "ent-enslaved-people-subject-to-1730-ordinance",
+      "ent-choctaw-nation"
+    ]
   }
 ]
