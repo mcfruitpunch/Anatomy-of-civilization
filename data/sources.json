@@ -2011,5 +2011,16 @@
     "url": "https://francearchives.gouv.fr/facomponent/ea463c74391f7966db0c45c5e915e6e766d1c31c",
     "locator": "FranceArchives record for COL C13 C 4 includes a “Consulter le document numérisé” link. This is volume 4, not COL C13 C 1 fols. 41 or 318; it corroborates a digitized-document pathway within the C13 C series but is not a witness to either target document.",
     "reviewed": true
+  },
+  {
+    "id": "src-cruzat-cabildo-1730-company-claim",
+    "type": "published_primary_transcription",
+    "title": "Cabildo Archives I: 22 April 1730 Superior Council ordinance concerning enslaved people held without lawful title",
+    "author": "Heloise H. Cruzat (transcription and translation); introduction by Henry P. Dart",
+    "year": 1920,
+    "publisher": "Louisiana Historical Society, Louisiana Historical Quarterly",
+    "url": "https://louisiana-anthology.org/texts/cruzat/cruzat--cabildo_archives.html",
+    "locator": "Louisiana Historical Quarterly, vol. 3, no. 1 (1920), pp. 71–99, document III; online French transcription and English translation. The Louisiana Anthology source metadata lists 2007, but the same Google Books volume is independently identified as LHQ 3.1 (1920); exact printed page of document III not verified.",
+    "reviewed": true
   }
 ]

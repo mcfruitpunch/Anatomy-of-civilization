@@ -859,7 +859,7 @@
     "id": "retrocession1731",
     "title": "Company Withdrawal, Royal Administration, Debts and Currency (1731–1744)",
     "period": "1717–1744",
-    "summary": "The French Council issued a retrocession decree on 23 January 1731 and a separate Louisiana Company-debt decree on 24 February 1731 (the debt decree was PRINTED in 1733). A May 1731 law reorganized Louisiana's Superior Council without Company directors. In January 1732, Salmon reported taking possession of certain physical assets for the king. Legal concession, regulatory liabilities, institutional appointments and asset custody are distinct. A separate 24 January Company-register extract, surviving as an 1889 certified copy, records a Company-authorized submission to pay 1,450,000 livres over ten years after the King reduced a 3,600,000-livre estimate; no formal execution or installment payment is established, and this is not the 24 February debt decree. Two 1735 LHC index cards now report private acknowledgments of indebtedness to the Company (6 August, Pierron/L'Eveque; 1 September, Boisson/Chesne). This is card-level creditor-direction evidence only: original note pages remain unread, amounts/terms and payments are unknown, and no explicit link to the 24 February 1731 decree is established.",
+    "summary": "The French Council issued a retrocession decree on 23 January 1731 and a separate Louisiana Company-debt decree on 24 February 1731 (the debt decree was PRINTED in 1733). A May 1731 law reorganized Louisiana's Superior Council without Company directors. In January 1732, Salmon reported taking possession of certain physical assets for the king. Legal concession, regulatory liabilities, institutional appointments and asset custody are distinct. A separate 24 January Company-register extract, surviving as an 1889 certified copy, records a Company-authorized submission to pay 1,450,000 livres over ten years after the King reduced a 3,600,000-livre estimate; no formal execution or installment payment is established, and this is not the 24 February debt decree. Two 1735 LHC index cards now report private acknowledgments of indebtedness to the Company (6 August, Pierron/L'Eveque; 1 September, Boisson/Chesne). This is card-level creditor-direction evidence only: original note pages remain unread, amounts/terms and payments are unknown, and no explicit link to the 24 February 1731 decree is established. A separate 22 April 1730 Superior Council ordinance, preserved here as a 1920 published transcription rather than an original manuscript reading, states that certain enslaved people in unpaid acquisition cases were hypothecated to the Company and prescribes a 100-livre-per-person amount in a specific recovery procedure. This documents a colonial legal claim over enslaved people in limited circumstances, not ownership of all enslaved people, execution, actual payment, or a link to the 24 February 1731 decree.",
     "summary_sources": [
       "src-bnf-retrocession-edict-1731",
       "src-louisiana-museum-retrocession",
@@ -876,7 +876,8 @@
       "src-lhc-lhq-inventory-1922-25",
       "src-lhc-colonial-document-access",
       "src-lcd-1735-aug-promissory-index",
-      "src-lcd-1735-sep-promissory-index"
+      "src-lcd-1735-sep-promissory-index",
+      "src-cruzat-cabildo-1730-company-claim"
     ],
     "decision_making": "The Company of the Indies had governed Louisiana under a concession following John Law's Company of the West in 1717. After colonial conflict and commercial losses, the Company ceded its administrative concession back to the French Crown in 1731. The surviving government decrees and 1732 Salmon letter show a process of legal withdrawal and asset handover that needed further decisions over exceptions and creditor debts. Distinct Choctaw diplomatic initiatives and contested Mobile trade rights continued across the handover. The royal retrocession document is dated 23 January 1731; an archival catalogue of a separate original debt law shows decree dated 24 February 1731 even though it was printed in a 1733 edition. A royal edict of 22 May 1731 excluded Company directors from the Superior Council. The 24 January 1731 Company deliberation, preserved in an 1889 certified copy, records the King's reduction of a 3,600,000-livre estimate to 1,450,000 livres and the Company's authorization for directors to submit an undertaking to pay in installments, subject to further royal order and form. This is a distinct Company-to-Crown obligation candidate, not a proven cash transfer or the separate 24 February Company-debt decree.",
     "decision_sources": [
@@ -900,7 +901,8 @@
       "src-nps-natchez-history",
       "src-zay-1892-louisiana-card-money-1744-recall",
       "src-surrey-1916-louisiana-card-money-implementation-1735-1746",
-      "src-smyth-natchez-diaspora-2016"
+      "src-smyth-natchez-diaspora-2016",
+      "src-cruzat-cabildo-1730-company-claim"
     ],
     "interpretations": [
       {
@@ -1049,6 +1051,7 @@
     ],
     "events": [
       "evt-1717-compagnie-occident",
+      "evt-1730-04-22-company-claim-enslaved-people",
       "evt-1731-jan-retrocession-document",
       "evt-1731-louisiana-retrocession",
       "evt-1732-salmon-possession",
@@ -1077,7 +1080,8 @@
       "ent-bernard-diron-dartaguiette",
       "ent-natchez-nation",
       "ent-fontaine-note-1731-unresolved",
-      "ent-brusle-note-1731-unresolved"
+      "ent-brusle-note-1731-unresolved",
+      "ent-enslaved-people-subject-to-1730-ordinance"
     ]
   }
 ]

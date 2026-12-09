@@ -1501,5 +1501,23 @@
       "src-lhc-lhq-inventory-1922-25",
       "src-lhc-colonial-document-access"
     ]
+  },
+  {
+    "id": "evt-1730-04-22-company-claim-enslaved-people",
+    "date": "1730-04-22",
+    "title": "Superior Council ordinance states a Company claim over certain enslaved people",
+    "summary": "A published French transcription of the 22 April 1730 ordinance states that enslaved people in specified unpaid-acquisition cases were hypothecated to the Company; where acquisition was paid, the claim belonged to deceased owners' successors. The ordinance set a 15-day surrender procedure and a 100-livre-per-person amount for a particular recovery process involving people acquired through Indigenous trade. The amount is a prescribed legal term, not proof of a payment. The original manuscript and execution of the ordinance remain unverified.",
+    "case": "retrocession1731",
+    "status": "documented",
+    "verification": "reviewed",
+    "sources": [
+      "src-cruzat-cabildo-1730-company-claim"
+    ],
+    "entities": [
+      "ent-french-superior-council-la",
+      "ent-compagnie-indes-france",
+      "ent-enslaved-people-subject-to-1730-ordinance",
+      "ent-choctaw-nation"
+    ]
   }
 ]
