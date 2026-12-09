@@ -35,7 +35,7 @@ assert.equal(extract.date, '1730-04-22');
 assert.equal(extract.reading_level, 'historical_secondary_transcription_not_verified_against_original');
 assert(extract.limitations.includes('published transcription'));
 assert(extract.limitations.includes('not a verified payment'));
-assert(extract.limitations.includes('not evidence of consent'));
+assert(extract.limitations.includes('not evidence of voluntary entry into slavery'));
 const rate = extract.reported_numbers.find(x => x.value === 100 && x.unit === 'livres_as_written');
 assert(rate && /not evidence.*paid|not evidence.*payment/i.test(rate.meaning), '100 livres is a prescribed legal amount, not an observed payment');
 assert(event.summary.includes('not proof') && event.summary.includes('not verified'));
