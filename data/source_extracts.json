@@ -606,5 +606,29 @@
     ],
     "event": "evt-1717-compagnie-occident",
     "case": "francemississippi1720"
+  },
+  {
+    "id": "extract-022",
+    "title": "1730 ordinance describes enslaved people as collateral in specified unpaid acquisition cases",
+    "date": "1730-04-22",
+    "date_role": "ordinance_date",
+    "place": "New Orleans, Province of Louisiana",
+    "record_kind": "published_transcription_of_superior_council_ordinance",
+    "reading_level": "historical_secondary_transcription_not_verified_against_original",
+    "language_original": "fr",
+    "paraphrase": "The French text published by Heloise H. Cruzat identifies an ordinance dated 22 April 1730. In the Attorney General's presentation, enslaved Black or Indigenous people held by others without lawful title could be subject to claims: if acquisition had not been paid, the people were described as hypothecated to the Company; if paid, they belonged to the successors of deceased masters. The Council ordered those holding people without title to surrender them to Rossard within fifteen days, for return to living masters or other disposition. For people acquired through trade with Indigenous people, the text prescribes 100 livres per person in the specified recovery process and forbids demanding more, under penalty of extortion. This is a legal rule recorded in a published transcription, not a transaction ledger or proof of payment.",
+    "reported_numbers": [
+      {
+        "value": 100,
+        "unit": "livres_as_written",
+        "meaning": "Amount prescribed per person in the ordinance's specified recovery process for enslaved people acquired through Indigenous trade; not evidence that anyone paid this sum."
+      }
+    ],
+    "limitations": "This is a 1920 published transcription (LHQ 3.1, pp.71–99, document III), not a direct examination of the original manuscript. The original folio/cote and present custody are not established here. The legal language is the Superior Council's perspective and treats enslaved people as property/collateral; it does not preserve their testimony or consent. The phrase 'of their own accord' is a colonial legal assertion, not evidence of voluntary entry into slavery. The 100-livre amount is prescribed by the ordinance, not a verified payment, settlement, Company receipt, or amount paid by the Choctaw. This ordinance predates and is distinct from the 24 February 1731 Company-debt decree; no direct relation between the two is established.",
+    "sources": [
+      "src-cruzat-cabildo-1730-company-claim"
+    ],
+    "event": "evt-1730-04-22-company-claim-enslaved-people",
+    "case": "retrocession1731"
   }
 ]
