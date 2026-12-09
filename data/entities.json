@@ -949,5 +949,15 @@
       "src-lcd-fontaine-promissory-note-1731"
     ],
     "verification": "reviewed"
+  },
+  {
+    "id": "ent-enslaved-people-subject-to-1730-ordinance",
+    "type": "population",
+    "name": "Enslaved people referenced in the 22 April 1730 ordinance (individuals unidentified)",
+    "description": "Unnamed enslaved Black and Indigenous people discussed in the published transcription of the 22 April 1730 Louisiana Superior Council ordinance. The text concerns contested custody/title and a Company claim in specified unpaid acquisition cases. It does not identify individuals, establish consent, or permit assigning all referenced people to a particular Indigenous nation.",
+    "sources": [
+      "src-cruzat-cabildo-1730-company-claim"
+    ],
+    "verification": "reviewed"
   }
 ]
