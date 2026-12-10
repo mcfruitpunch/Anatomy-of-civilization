@@ -2022,5 +2022,16 @@
     "url": "https://louisiana-anthology.org/texts/cruzat/cruzat--cabildo_archives.html",
     "locator": "Louisiana Historical Quarterly, vol. 3, no. 1 (1920), pp. 71–99, document III; online French transcription and English translation. The Louisiana Anthology source metadata lists 2007, but the same Google Books volume is independently identified as LHQ 3.1 (1920); exact printed page of document III not verified.",
     "reviewed": true
+  },
+  {
+    "id": "src-lhc-wpa-black-book-20-1731",
+    "type": "archival_translation_retrieval_lead",
+    "title": "WPA Black Book 20: Louisiana colonial documents, January–December 1731",
+    "author": "Works Progress Administration translators; scan held by Louisiana Historical Center",
+    "year": "1930s",
+    "publisher": "Louisiana Historical Center / Louisiana State Museum",
+    "url": "https://www.dropbox.com/scl/fi/9bhpqkq0djd3zywa41lvq/Black_Book_20_1731_Jan-Dec.pdf?dl=0&rlkey=dmtth9s0tbkncfv9b62l9nrdx&st=y1xf6ufr",
+    "locator": "The Louisiana State Museum's official Louisiana Colonial Documents reference page lists this exact linked PDF under “WPA Black Books, 1613–September 1743” as “1731 January–December.” The institution describes the Black Books as translations made by the WPA in the 1930s, arranged chronologically; it warns that documents may be separated, some pages are missing, and some listed documents have been lost. The PDF link was opened from official page link 59 on 10 Dec 2026, but the PDF contents and any 24 Feb 1731 entry were not examined. This is a targeted retrieval lead, not evidence that the debt decree appears in the volume or that its translation is accurate.",
+    "reviewed": true
   }
 ]
