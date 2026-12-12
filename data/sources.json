@@ -1316,7 +1316,7 @@
     "year": 1731,
     "publisher": "Paris: Imprimerie royale; BnF Catalogue général",
     "url": "https://catalogue.bnf.fr/affiner.do?afficheRegroup=false&critereRecherche=&index=&listeAffinages=FacPays_fr%3BFacNatDoc_a%3BFacLan_fre%3BAUT3_12495798&motRecherche=&nbResultParPage=100&numNotice=&triResultParPage=0&trouveDansFiltre=NoticePUB&typeNotice=",
-    "locator": "BnF filtered catalogue results, entry 39: '[Acte. 1731-02-24. Versailles] Arrest du Conseil... concernant le payement des dettes de la compagnie des Indes à la Louisiane... Impr. royale', publication year 1731. This is a catalogue-search result, not a stable item permalink or examination of operative text; confirm the individual BnF record and original copy.",
+    "locator": "BnF Catalogue général filtered result entry 39: '[Acte. 1731-02-24. Versailles] Arrest du Conseil... concernant le payement des dettes de la compagnie des Indes à la Louisiane... Impr. royale', publication year 1731. This is a distinct catalogue description of a 1731 Imprimerie royale printing. The BnF Patrimoines Partagés Compagnie des Indes index separately links a 1733 digital printing at Gallica ARK ark:/12148/btv1b8602624n (not evidence that the 1731 imprint is the same physical copy). The filtered search URL is not a stable item permalink. Neither 1731 nor 1733 operative pages were examined in this run; no edition collation, liability allocation, settlement or payment is established.",
     "reviewed": true
   },
   {
@@ -2032,6 +2032,17 @@
     "publisher": "Louisiana Historical Center / Louisiana State Museum",
     "url": "https://www.dropbox.com/scl/fi/9bhpqkq0djd3zywa41lvq/Black_Book_20_1731_Jan-Dec.pdf?dl=0&rlkey=dmtth9s0tbkncfv9b62l9nrdx&st=y1xf6ufr",
     "locator": "The Louisiana State Museum's official Louisiana Colonial Documents reference page lists this exact linked PDF under “WPA Black Books, 1613–September 1743” as “1731 January–December.” The institution describes the Black Books as translations made by the WPA in the 1930s, arranged chronologically; it warns that documents may be separated, some pages are missing, and some listed documents have been lost. The PDF link was opened from official page link 59 on 10 Dec 2026, but the PDF contents and any 24 Feb 1731 entry were not examined. This is a targeted retrieval lead, not evidence that the debt decree appears in the volume or that its translation is accurate.",
+    "reviewed": true
+  },
+  {
+    "id": "src-bnf-compagnies-commerce-debt-print-cross-index-2026",
+    "type": "institutional_catalogue_cross_reference",
+    "title": "BnF Patrimoines Partagés — Compagnies de commerce / Compagnie des Indes document index",
+    "author": "Bibliothèque nationale de France; contextual essay by Catherine Desbarats",
+    "year": 2021,
+    "publisher": "BnF Patrimoines Partagés — France-Amériques",
+    "url": "https://heritage.bnf.fr/france-ameriques/en/compagnies-commerce",
+    "locator": "Page opened 12 Dec 2026, lines 165–170 under 'Compagnie des Indes': separately lists the 1731 Louisiana/Illinois retrocession arrêt and the 1733 Company-debt arrêt. The 1733 item links to Gallica ARK ark:/12148/btv1b8602624n. This curated index is a retrieval/cross-reference aid, not a transcription or proof that the 1731 and 1733 printed witnesses have identical text. The 1731 Catalogue général result is a separate record: act dated 24 Feb 1731, Versailles; Imprimerie royale; publication year 1731. No operative pages examined.",
     "reviewed": true
   }
 ]
