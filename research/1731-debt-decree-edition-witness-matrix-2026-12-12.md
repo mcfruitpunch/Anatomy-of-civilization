@@ -33,3 +33,14 @@ No source-level extract of legal clauses, debtor, creditor, authorized payee, am
 ## Human and colonial context
 
 The BnF's contextual essay by Catherine Desbarats describes chartered companies as legal persons with powers to borrow, own property, and litigate, while also situating those powers within imperial expansion and colonial violence. That is general institutional context, not the debt arrêt's operative rule. The fiscal documents were produced by colonial authorities and corporate actors; they do not by themselves convey the perspectives or consent of Indigenous nations or enslaved people whose lands, labor, and lives were governed through colonial institutions. Community-authored histories and petitions by enslaved people remain distinct evidence, not decorative context.
+
+
+## Reproducible Gallica retrieval protocol (13 December 2026)
+
+The BnF's official [Gallica API documentation](https://api.bnf.fr/fr/api-document-de-gallica) documents three distinct services relevant to a printed witness: (1) the Pagination service, queried with the document ARK; (2) the precomputed image service, using the ARK plus a physical-page selector such as `f1` and a resolution qualifier; and (3) OCR retrieval through `RequestDigitalElement`, with `O=` set to the document identifier, `E=ALTO`, and `Deb=` set to the page number. These are official request patterns, not evidence that every page has OCR or that OCR is accurate.
+
+For the curated 1733 item ARK `ark:/12148/btv1b8602624n`, the following were attempted on 13 December 2026: the item landing page, IIIF manifest, Pagination service, first high-resolution page, and first-page ALTO request. The available retrieval interface returned inaccessible/internal errors for these requests. It did not expose HTTP response codes or content. Accordingly, no page count, page image, OCR text, or page-level transcription is recorded. The earlier ALTO attempt is already logged as `src-bnf-gallica-alto-request-2026-12-02`; this run adds no duplicate access-attempt source record.
+
+**Next practical action:** request a two-page reproduction from BnF or consult the Columbia Law Library copy in person/through its reproduction service. Ask BnF to confirm whether its 1731 Imprimerie royale catalogue witness is a separate physical edition and whether its item has digitized images. Keep the two editions separate until their title pages, colophons, pagination, and operative wording have been collated.
+
+**Evidence classification:** official API documentation = retrieval-method evidence; BnF/Columbia entries = catalogue evidence; direct item/page access = not achieved; legal clauses and financial consequences = unverified. No debtor, creditor allocation, settlement, or payment is inferred.
