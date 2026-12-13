@@ -1954,7 +1954,7 @@
     "year": null,
     "publisher": "BnF API et jeux de données",
     "url": "https://api.bnf.fr/fr/api-document-de-gallica",
-    "locator": "Section 'OCR': RequestDigitalElement endpoint accepts the digital document ARK identifier and page number and returns ALTO XML OCR. This documents a retrieval method; it does not establish that OCR exists or is accurate for the 1733 debt decree.",
+    "locator": "BnF official Gallica API documentation sections on pagination, precomputed page images, and OCR: Pagination service accepts an ARK; image service uses /ark:/.../[qualifier] with fN page selector and thumbnail/lowres/medres/highres qualifiers; OCR uses RequestDigitalElement with O=ARK, E=ALTO, Deb=page number. For the 1733 debt-arrêt item ARK ark:/12148/btv1b8602624n, these are documented request patterns only. Direct Pagination, IIIF manifest, highres page, and ALTO requests were attempted 13 Dec 2026 through the available web retrieval interface but returned interface-level inaccessible/internal errors; no HTTP status, page count, image, OCR, or document text was obtained. Do not treat these failures as evidence of archival absence or infer page numbers/page count. API documentation examined; target item not retrieved.",
     "reviewed": true
   },
   {
