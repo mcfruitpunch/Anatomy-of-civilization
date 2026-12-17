@@ -630,5 +630,24 @@
     ],
     "event": "evt-1730-04-22-company-claim-enslaved-people",
     "case": "retrocession1731"
+  },
+  {
+    "id": "extract-023",
+    "title": "Scholarly archival locator for the September 1716 Superior Council edict used as the 1731 comparison baseline",
+    "date": "1716-09",
+    "date_role": "month_and_year_in_archival_title_quoted_by_Ribeaux_not_directly_verified",
+    "place": "Louisiana / French Crown",
+    "record_kind": "scholarly_archival_locator_for_archival_copy",
+    "reading_level": "scholarly_reference_not_original_text_or_transcription",
+    "language_original": "fr",
+    "paraphrase": "Alexandre Ribeaux, “Homicide, impérialisme et vengeance en Louisiane française entre 1738–1740,” Conflictualité 5 (2026), PDF p. 9 n. 46, quotes the title « Copie de l’édit pour l’établissement d’un conseil supérieur à la Louisiane, septembre 1716 » and cites ANOM COL F3 241 fol. 130. At PDF p. 8 n. 39, Ribeaux cites a 22 May 1731 copy at ANOM COL F3 242 fol. 190 and says the later edict returned the Council's composition to the 1716 arrangement, excluding Company directors. This provides a precise scholarly locator for the comparator document, not its operative wording.",
+    "reported_numbers": [],
+    "limitations": "Neither ANOM folio was directly examined for this extract. The 1716 title supplies month/year only; no exact day is assigned. The scholar's comparison does not substitute for direct collation of the two copies. No individual judges, full jurisdictional scope, implementation in distant places, Company liability, Crown debt assumption, settlement, or payment is established. These are French administrative sources and do not establish Indigenous consent or preserve enslaved people's testimony.",
+    "sources": [
+      "src-anom-1716-louisiana-council-edict-copy",
+      "src-unilim-1731-retrocession"
+    ],
+    "event": "evt-1731-superior-council-reorganization",
+    "case": "retrocession1731"
   }
 ]
