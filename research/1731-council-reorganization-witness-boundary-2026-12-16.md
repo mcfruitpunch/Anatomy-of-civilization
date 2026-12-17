@@ -33,3 +33,16 @@ The cited materials are royal and colonial administrative records. They do not r
 2. Request and examine Archives de la Marine A1-69, fol. 20; compare wording, date, signatures, and copy endorsements.
 3. Consult AN Colonies A22, fols. 134–135; A23, fols. 106–107; B55, fols. 634–635; and draft C13A13, fol. 260 only to the extent needed to establish the instrument's documentary relationships.
 4. Keep the 24 February 1731 debt decree's two operative pages as the highest-priority unresolved legal source. No liability or payment should be inferred from this governance audit.
+
+
+## 17 December 2026 — 1716 comparator folio locator added
+
+A source-level comparator is now recorded for the institutional baseline cited in the 1731 Council-reorganization discussion.
+
+Alexandre Ribeaux, “Homicide, impérialisme et vengeance en Louisiane française entre 1738–1740,” *Conflictualité* 5 (2026), PDF p. 9, note 46, quotes the archival title « Copie de l’édit pour l’établissement d’un conseil supérieur à la Louisiane, septembre 1716 » and cites **ANOM COL F3 241, folio 130**. In PDF p. 8, note 39, the same article cites the 22 May 1731 copy at **ANOM COL F3 242, folio 190**, describing the 1731 measure as restoring the 1716 composition and excluding Company directors.
+
+**Evidence status:** this is a precise scholarly archival locator and a reported comparison. Neither folio was directly examined in this milestone. The 1716 archival title supplies month and year only; no day is inferred. The full 1716 clauses, the 1731 wording, and their implementation remain unverified.
+
+**Why the comparison matters:** the 1716 item is now a distinct source/document/extract rather than an implicit, unlocated reference inside the 1731 discussion. The 1731 and 24 May 1731 A1-69 references remain distinct. No Company debt, Crown assumption, individual appointment, Indigenous consent, settlement, or payment is inferred.
+
+**Next archival action:** request images of COL F3 241 fol.130 and COL F3 242 fol.190 together so their text, endorsements, and copy relationships can be collated. This is secondary to the still-unread two operative pages of the 24 February 1731 Company-debt arrêt under Issue #24.
