@@ -900,5 +900,24 @@
       "ent-enslaved-people-subject-to-1730-ordinance",
       "ent-choctaw-nation"
     ]
+  },
+  {
+    "id": "doc-048",
+    "date": "1716-09",
+    "place": "French Crown / Louisiana",
+    "title": "Copy of September 1716 edict establishing the Superior Council of Louisiana",
+    "document_kind": "archival_copy_of_royal_governance_edict",
+    "access_level": "scholarly_reference_only",
+    "reference": "ANOM COL F3 241 fol. 130; archival title quoted in Ribeaux 2026, PDF p. 9 n. 46. Compared by Ribeaux with the 22 May 1731 copy at COL F3 242 fol. 190, PDF p. 8 n. 39.",
+    "established": "Alexandre Ribeaux quotes the archival title « Copie de l’édit pour l’établissement d’un conseil supérieur à la Louisiane, septembre 1716 » and gives the locator ANOM COL F3 241 fol. 130 (2026 article, PDF p. 9 n. 46). In the same article, he says the 22 May 1731 edict at COL F3 242 fol. 190 returned the Council's composition to the 1716 arrangement and excluded Company directors (PDF p. 8 n. 39). This identifies the earlier institutional baseline and the scholar's documentary comparison; it does not establish the full 1716 clauses.",
+    "limitations": "ANOM COL F3 241 fol. 130 was not directly examined or transcribed. The date is given only as September 1716 in the cited archival title; no day is inferred. Ribeaux's comparison is scholarly interpretation, not a substitute for collating the 1716 and 1731 folios. No judge roster, appointment, jurisdictional implementation, Company debt assumption, liability, settlement, amount, or payment is established. The French Crown's administrative instrument does not establish Indigenous consent to French territorial claims or describe enslaved people's experiences; those perspectives require independent community-authored and person-centered evidence.",
+    "sources": [
+      "src-anom-1716-louisiana-council-edict-copy",
+      "src-unilim-1731-retrocession"
+    ],
+    "entities": [
+      "ent-french-crown",
+      "ent-french-superior-council-la"
+    ]
   }
 ]
