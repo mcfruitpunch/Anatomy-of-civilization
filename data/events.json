@@ -1519,5 +1519,21 @@
       "ent-enslaved-people-subject-to-1730-ordinance",
       "ent-choctaw-nation"
     ]
+  },
+  {
+    "id": "evt-1735-03-30-company-debt-ordinance",
+    "date": "1735-03-30",
+    "title": "HNOC catalogue identifies a Superior Council ordinance on Company debts and commodity prices",
+    "summary": "The Historic New Orleans Collection's Surrey Calendar item 8949 describes a three-page New Orleans ordinance dated 30 March 1735 concerning payment of debts to the Company of the Indies and prices at which furs, indigo, tobacco, cotton, pitch, tar and rice were to be received. It cites ANOM A 23:118. Catalogue abstract only: original pages and microfilm frames remain unread; actual valuations, legal mechanism, covered parties, commodity deliveries, debt discharge and payments are unverified. No direct connection to the 24 February 1731 debt arrêt is established.",
+    "case": "retrocession1731",
+    "entities": [
+      "ent-french-superior-council-la",
+      "ent-compagnie-indes-france"
+    ],
+    "status": "documented",
+    "verification": "catalogue_only",
+    "sources": [
+      "src-hnoc-1735-company-debts-commodities"
+    ]
   }
 ]
