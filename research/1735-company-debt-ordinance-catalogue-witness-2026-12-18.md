@@ -15,7 +15,7 @@ This record adds a later debt-administration witness without treating it as the 
 - Updated archival citation: **ANOM, A 23:118** (earlier notation AC A 23:118).
 - Catalogue record: https://surrey.hnoc.org/full_notice.php?id_document=8949
 
-HNOC lists microfilm copies at the Library of Congress, Center for Louisiana Studies, and HNOC. The notice does not identify a reel/frame or copy-specific shelf identifier. The three original pages and microfilm copies were not examined.
+The HNOC notice explicitly lists microfilm at the Library of Congress and the Center for Louisiana Studies; it does not list HNOC as a microfilm holder. The notice does not identify a reel/frame or copy-specific shelf identifier. The three original pages and microfilm copies were not examined.
 
 ## Evidence classification
 
