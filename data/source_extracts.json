@@ -657,11 +657,11 @@
     "date_role": "date_in_HNOC_archival_calendar_abstract_not_original_page_examined",
     "place": "New Orleans, Province of Louisiana",
     "record_kind": "archival_calendar_abstract_of_superior_council_ordinance",
-    "reading_level": "institutional_archival_calendar_abstract_not_original_transcription",
-    "language_original": "fr",
+    "reading_level": "archival_catalogue_abstract_not_original_text",
+    "language_original": "unknown_not_examined",
     "paraphrase": "The Historic New Orleans Collection's Surrey Calendar item 8949 describes a three-page Superior Council ordinance dated 30 March 1735 in New Orleans. Its abstract says it concerns payment of debts to the Company of the Indies and prices at which furs, indigo, tobacco, cotton, pitch, tar, and rice were to be received. The updated archival citation is ANOM A 23:118 (earlier AC A 23:118). This is a catalogue abstract only; it does not disclose the actual prices, the legal mechanism, the covered debtors, whether receipt of produce discharged any debt, or whether any transaction occurred.",
     "reported_numbers": [],
-    "limitations": "HNOC item 8949 is an archival calendar description, not the three-page ordinance. The original pages and microfilm copies at the Library of Congress/Center for Louisiana Studies and HNOC were not examined; no reel/frame or copy-specific shelf identifier is supplied. Do not treat the listed commodities as evidence of actual delivery or payment, and do not infer a link to the separate 24 February 1731 Company-debt arrêt without an explicit cross-reference in the original text. This French colonial administrative abstract does not represent Indigenous nations' consent or enslaved people's experiences; those perspectives require independent community-authored and person-centered evidence.",
+    "limitations": "HNOC Surrey Calendar item 8949 is an institutional catalogue abstract, not the original three-page ordinance; original text and microfilm copies were not examined. HNOC item 8949 is an archival calendar description, not the three-page ordinance. The original pages and microfilm copies at the Library of Congress/Center for Louisiana Studies and HNOC were not examined; no reel/frame or copy-specific shelf identifier is supplied. Do not treat the listed commodities as evidence of actual delivery or payment, and do not infer a link to the separate 24 February 1731 Company-debt arrêt without an explicit cross-reference in the original text. This French colonial administrative abstract does not represent Indigenous nations' consent or enslaved people's experiences; those perspectives require independent community-authored and person-centered evidence.",
     "sources": [
       "src-hnoc-1735-company-debts-commodities"
     ],
