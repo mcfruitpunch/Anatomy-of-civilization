@@ -1530,7 +1530,7 @@
       "ent-french-superior-council-la",
       "ent-compagnie-indes-france"
     ],
-    "status": "documented",
+    "status": "interpretation",
     "verification": "catalogue_only",
     "sources": [
       "src-hnoc-1735-company-debts-commodities"
