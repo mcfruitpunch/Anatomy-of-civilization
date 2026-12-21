@@ -667,5 +667,29 @@
     ],
     "event": "evt-1735-03-30-company-debt-ordinance",
     "case": "retrocession1731"
+  },
+  {
+    "id": "extract-025",
+    "title": "Published transcription of 9 September 1733 Superior Council rule on property sales and creditor opposition",
+    "date": "1733-09-09",
+    "date_role": "date_in_published_French_transcription_not_manuscript_verified",
+    "place": "New Orleans, Province of Louisiana",
+    "record_kind": "published_transcription_of_superior_council_decree",
+    "reading_level": "historical_secondary_transcription_not_verified_against_original",
+    "language_original": "fr",
+    "paraphrase": "Heloise H. Cruzat's published French transcription, document VII in “Cabildo Archives I,” dates a Superior Council decree to 9 September 1733. The Attorney General's presentation says houses, plantations and other immovables had been sold without Council permission and in fraud of lawful creditors. The decree requires local judicial permission and three consecutive Sunday notices before sale, bars notaries from accepting noncompliant contracts, and—according to the published English translation—allows creditors opposing a sale to seek the purchase price from purchasers even after payment, leaving purchasers recourse against vendors. It also prescribes a 50-livre fine for the hospital, jointly payable by sellers and purchasers. This is a published transcription of a local rule, not proof of an individual creditor's recovery or a completed payment.",
+    "reported_numbers": [
+      {
+        "value": 50,
+        "unit": "livres_as_written",
+        "meaning": "Fine prescribed by the published transcription for the hospital, jointly payable by seller and purchaser for the specified violation; not evidence of an assessed or paid fine."
+      }
+    ],
+    "limitations": "The original manuscript and current item-level cote were not examined. Dart's introduction says originals were in the Louisiana Historical Society's Cabildo archives unless otherwise noted and warns of difficult handwriting and translation problems. The online French body reads 'meubles' in one clause although the heading and context refer to 'immeubles' and the English translation says real property; verify against the original before treating the wording as settled. Do not infer any specific debtor, creditor, property sale, payment, or link to the 24 February 1731 royal Company-debt decree. The record is a colonial court's creditor-protection rule and does not supply Indigenous consent or enslaved people's testimony.",
+    "sources": [
+      "src-cruzat-cabildo-1730-company-claim"
+    ],
+    "event": "evt-1733-09-09-property-sale-creditor-rule",
+    "case": "retrocession1731"
   }
 ]
