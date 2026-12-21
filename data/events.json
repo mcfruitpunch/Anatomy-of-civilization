@@ -1535,5 +1535,20 @@
     "sources": [
       "src-hnoc-1735-company-debts-commodities"
     ]
+  },
+  {
+    "id": "evt-1733-09-09-property-sale-creditor-rule",
+    "date": "1733-09-09",
+    "title": "Superior Council decree regulates property sales and creditor opposition",
+    "summary": "Heloise H. Cruzat's published transcription of a 9 September 1733 Superior Council decree describes a local rule requiring judicial permission and three Sunday publications for property sales, with creditor remedies and a fine for noncompliance. The original manuscript is not examined. The French body has a 'meubles'/'immeubles' wording inconsistency against its heading and translation. This is distinct from the 24 February 1731 royal Company-debt decree and establishes no particular sale, recovery, settlement or payment.",
+    "case": "retrocession1731",
+    "entities": [
+      "ent-french-superior-council-la"
+    ],
+    "status": "documented",
+    "verification": "published_transcription_only",
+    "sources": [
+      "src-cruzat-cabildo-1730-company-claim"
+    ]
   }
 ]
