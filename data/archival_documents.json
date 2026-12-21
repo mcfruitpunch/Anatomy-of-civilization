@@ -938,5 +938,22 @@
       "ent-compagnie-indes-france"
     ],
     "case": "retrocession1731"
+  },
+  {
+    "id": "doc-050",
+    "date": "1733-09-09",
+    "place": "New Orleans, Province of Louisiana",
+    "title": "Superior Council decree regulating sales of immovable property to protect creditors (published transcription)",
+    "document_kind": "published_transcription_of_superior_council_decree",
+    "access_level": "historical_edited_text_not_original",
+    "reference": "Heloise H. Cruzat, “Cabildo Archives I,” Louisiana Historical Quarterly 3, no. 1 (1920), pp. 71–99, document VII; online transcription: https://louisiana-anthology.org/texts/cruzat/cruzat--cabildo_archives.html. Original manuscript is stated by the editor to be among the Louisiana Historical Society's Cabildo archives unless otherwise noted; no item-level cote is supplied.",
+    "established": "The published French transcription dates the decree 9 September 1733 and records signatures attributed to Salmon, Prat, Lafreniere, Raguet and Rossard. It says the Superior Council acted after the Attorney General reported sales of houses, plantations and other immovables without permission and in fraud of lawful creditors. The decree requires prior permission from the local judge and three consecutive Sunday publications; notaries are prohibited from passing or receiving contracts without evidence of permission and publication. The published English translation says contracts made in breach are null and that purchasers may have to pay the purchase price to creditors who later oppose the sale, even if the price was already paid, with recourse against vendors. It also states a 50-livre fine for the hospital, payable jointly by sellers and purchasers. These are provisions in a published transcription, not evidence of a specific sale, creditor recovery or payment.",
+    "limitations": "The original manuscript was not examined and the publication gives no item-level archival cote or current shelfmark. Henry P. Dart's introduction says the originals were in the Louisiana Historical Society's Cabildo archives unless otherwise noted, but also warns that the manuscript is difficult to decipher and that copying and translation by non-specialists can be uncertain. The French body as rendered online says 'aucuns meubles' in one clause, while the heading, context (maisons, habitations, immeubles) and English translation indicate immovable property; this apparent textual inconsistency must be checked against the manuscript and must not be silently normalized. This is a local Superior Council creditor-protection rule, not the royal 24 February 1731 Company-debt decree. It does not identify any particular debtor, creditor, property, Company claim, completed sale, amount paid or settlement. It does not establish that the 1731 decree caused this 1733 rule. Colonial legal records do not establish Indigenous consent or preserve enslaved people's experiences; community-authored and person-centered sources remain necessary.",
+    "sources": [
+      "src-cruzat-cabildo-1730-company-claim"
+    ],
+    "entities": [
+      "ent-french-superior-council-la"
+    ]
   }
 ]
