@@ -1535,5 +1535,22 @@
     "sources": [
       "src-hnoc-1735-company-debts-commodities"
     ]
+  },
+  {
+    "id": "evt-1731-05-22-royal-memoir",
+    "date": "1731-05-22",
+    "title": "HNOC catalogue identifies Louis XV's royal memoir to Périer and Salmon on Louisiana retrocession",
+    "summary": "The Historic New Orleans Collection's Surrey Calendar item 6930 describes a 19-page royal memoir dated 22 May 1731 at Marly, addressed by Louis XV to Périer and Salmon. Its abstract covers retrocession, administrative powers including debts and justice, Superior Council administration, Indigenous affairs, military matters, commerce and colonial production. ANOM B 55:593 (earlier AC B 55:593). Catalogue-only: the original pages and microfilm frames remain unread; no legal debtor, creditor allocation, property transfer detail, payment, or implementation is established. This is distinct from the Superior Council composition edict cited at COL F3 242 fol.190 and the separately cited 24 May letters patent at A1-69 fol.20.",
+    "case": "retrocession1731",
+    "entities": [
+      "ent-french-crown",
+      "ent-salmon-edme-gatien",
+      "ent-french-superior-council-la"
+    ],
+    "status": "interpretation",
+    "verification": "catalogue_only",
+    "sources": [
+      "src-hnoc-1731-royal-memoir-perier-salmon"
+    ]
   }
 ]

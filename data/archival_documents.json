@@ -938,5 +938,25 @@
       "ent-compagnie-indes-france"
     ],
     "case": "retrocession1731"
+  },
+  {
+    "id": "doc-050",
+    "date": "1731-05-22",
+    "place": "Marly, France",
+    "title": "Royal memoir to Périer and Salmon concerning Louisiana retrocession and colonial administration (catalogue abstract)",
+    "document_kind": "royal_memoir_on_louisiana_retrocession_archival_calendar_abstract",
+    "access_level": "museum_catalogue_description",
+    "reference": "Historic New Orleans Collection, Guide to French Louisiana Manuscripts, Surrey Calendar item 6930; ANOM B 55:593 (earlier AC B 55:593); 19 pages; Marly, 22 May 1731. HNOC notice: https://surrey.hnoc.org/full_notice.php?id_document=6930. Catalogue lists microfilm at Library of Congress and Center for Louisiana Studies; no reel/frame supplied.",
+    "established": "The HNOC Surrey Calendar identifies a 19-page royal memoir dated 22 May 1731 at Marly, authored by Louis XV and addressed to Périer and Salmon. Its abstract describes the subject as Louisiana retrocession and the recipients' relations, duties and powers concerning military affairs, land grants, police, justice, church affairs and debts; it also lists agriculture and commodities, commerce, Superior Council administration of funds, food, munitions and merchandise, Indigenous affairs, troops, fortifications, Illinois government and artillery. This establishes the catalogue's description of the instrument's scope, not its operative wording or implementation.",
+    "limitations": "The original 19 pages at ANOM B 55:593 and the catalogue-listed microfilm have not been examined. The abstract does not identify individual debtors, creditors, amounts, legal liability allocation, payments, property schedules, or the precise provisions governing Indigenous nations. Do not conflate this royal memoir with the separately cited 22 May 1731 Superior Council composition edict at ANOM COL F3 242 fol.190 or the separately cited 24 May letters patent at Archives de la Marine A1-69 fol.20. The catalogue is a French Crown administrative description, not Indigenous testimony or the experiences of enslaved people; those require independent community-authored and person-centered evidence.",
+    "sources": [
+      "src-hnoc-1731-royal-memoir-perier-salmon"
+    ],
+    "entities": [
+      "ent-french-crown",
+      "ent-salmon-edme-gatien",
+      "ent-french-superior-council-la"
+    ],
+    "case": "retrocession1731"
   }
 ]

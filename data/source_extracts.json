@@ -667,5 +667,23 @@
     ],
     "event": "evt-1735-03-30-company-debt-ordinance",
     "case": "retrocession1731"
+  },
+  {
+    "id": "extract-025",
+    "title": "HNOC catalogue abstract for Louis XV's 22 May 1731 royal memoir to Périer and Salmon",
+    "date": "1731-05-22",
+    "date_role": "date_in_HNOC_archival_calendar_abstract_not_original_pages_examined",
+    "place": "Marly, France",
+    "record_kind": "archival_calendar_abstract_of_royal_memoir",
+    "reading_level": "archival_catalogue_abstract_not_original_text",
+    "language_original": "unknown_not_examined",
+    "paraphrase": "The Historic New Orleans Collection's Surrey Calendar item 6930 identifies a 19-page royal memoir dated 22 May 1731 at Marly, authored by Louis XV and addressed to Périer and Salmon. Its abstract describes instructions concerning Louisiana retrocession and the recipients' relations, duties and powers across military affairs, land grants, police, justice, church affairs and debts. It also lists agriculture and colonial commodities, commerce, Superior Council administration of funds, food, munitions and merchandise, Indigenous affairs, troops, fortifications, Illinois government and artillery. The archival citation is ANOM B 55:593 (earlier AC B 55:593). This is a catalogue-level scope description only.",
+    "reported_numbers": [],
+    "limitations": "The 19 original pages and catalogue-listed microfilm at the Library of Congress and Center for Louisiana Studies have not been examined; no reel/frame is supplied. The abstract does not provide the memoir's clauses, debt direction, parties, amounts, property schedule, enforcement, payments or implementation. Do not conflate this royal memoir with the separate Superior Council composition edict cited at ANOM COL F3 242 fol.190 or the separately cited 24 May letters patent at Archives de la Marine A1-69 fol.20. This Crown administrative description does not establish Indigenous consent or represent enslaved people's experiences. Community-authored and person-centered sources are required for those histories.",
+    "sources": [
+      "src-hnoc-1731-royal-memoir-perier-salmon"
+    ],
+    "event": "evt-1731-05-22-royal-memoir",
+    "case": "retrocession1731"
   }
 ]
