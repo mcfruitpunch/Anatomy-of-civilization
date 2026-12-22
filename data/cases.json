@@ -877,7 +877,8 @@
       "src-lhc-colonial-document-access",
       "src-lcd-1735-aug-promissory-index",
       "src-lcd-1735-sep-promissory-index",
-      "src-cruzat-cabildo-1730-company-claim"
+      "src-cruzat-cabildo-1730-company-claim",
+      "src-hnoc-1731-royal-memoir-perier-salmon"
     ],
     "decision_making": "The Company of the Indies had governed Louisiana under a concession following John Law's Company of the West in 1717. After colonial conflict and commercial losses, the Company ceded its administrative concession back to the French Crown in 1731. The surviving government decrees and 1732 Salmon letter show a process of legal withdrawal and asset handover that needed further decisions over exceptions and creditor debts. Distinct Choctaw diplomatic initiatives and contested Mobile trade rights continued across the handover. The royal retrocession document is dated 23 January 1731; an archival catalogue of a separate original debt law shows decree dated 24 February 1731 even though it was printed in a 1733 edition. A royal edict of 22 May 1731 excluded Company directors from the Superior Council. The 24 January 1731 Company deliberation, preserved in an 1889 certified copy, records the King's reduction of a 3,600,000-livre estimate to 1,450,000 livres and the Company's authorization for directors to submit an undertaking to pay in installments, subject to further royal order and form. This is a distinct Company-to-Crown obligation candidate, not a proven cash transfer or the separate 24 February Company-debt decree.",
     "decision_sources": [
@@ -1047,7 +1048,8 @@
       "Compare the 20 April 1735 C 13c, 1:318 reply with the 30 March 1735 A 23:118 commodity ordinance and the 30 September 1733 C 13 vol.16:166 Company-notes correspondence only after reading the original texts; no relationship among these records is currently established.",
       "Consult University of Louisiana at Lafayette Collection 329, reels 539–541, for ANOM C 13c volumes 1–4. Ask the archivist to identify the individual reel/frame for volume 1 folios 41 and 318; the finding aid gives only a three-reel range.",
       "Obtain and transcribe ANOM COL G1 464/10p. (Archives de la Nouvelle-France item 31196, 14 August 1734); verify the catalogue's description of Company house-advance claims and Salmon's requested half remission, then compare with HNOC item 8981 (20 April 1735, C 13c 1:318) only if the original text supplies a direct link.",
-      "Obtain legible preservation images and transcribe the handwritten front/reverse of LHC 1731-02-22-02; seek a receipt/discharge in the Bruslé succession. Do not connect the note to the 24 February 1731 Company-debt decree without an explicit cross-reference."
+      "Obtain legible preservation images and transcribe the handwritten front/reverse of LHC 1731-02-22-02; seek a receipt/discharge in the Bruslé succession. Do not connect the note to the 24 February 1731 Company-debt decree without an explicit cross-reference.",
+      "Obtain and transcribe the 19-page royal memoir catalogued as HNOC Surrey Calendar item 6930 (22 May 1731, Marly; ANOM B 55:593). Separate its instructions on debts, Superior Council administration, Indigenous affairs and colonial property from the distinct 22 May Superior Council composition edict at COL F3 242 fol.190 and the 24 May letters patent at Archives de la Marine A1-69 fol.20. Identify exact clauses and implementation only from the original pages; catalogue abstract alone establishes neither liability allocation nor payment."
     ],
     "events": [
       "evt-1717-compagnie-occident",
@@ -1068,7 +1070,8 @@
       "evt-1731-fontaine-brusle-promissory-note",
       "evt-1735-08-06-pierron-leveque-company-debt-card",
       "evt-1735-09-01-boisson-chesne-company-debt-card",
-      "evt-1735-03-30-company-debt-ordinance"
+      "evt-1735-03-30-company-debt-ordinance",
+      "evt-1731-05-22-royal-memoir"
     ],
     "entities": [
       "ent-french-crown",
