@@ -74,7 +74,7 @@ function validate(data) {
   // The C 13, vol.16:166 outgoing Council letter is not the separate
   // C 13c, 1:318 reply about a proposed one-half reduction of Company debts.
   assert.equal(reduction.document, 'doc-041');
-  assert.match(reduction.archival_locator, /ANOM C 13c, 1:318/);
+  assert.match(reduction.archival_locator, /ANOM C 13c, vol\.1, fol\.318/);
   assert.notEqual(paper.archival_locator, reduction.archival_locator);
 
   const salmon = byId('claim-1734-company-house-advance-claims');
