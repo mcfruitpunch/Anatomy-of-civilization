@@ -68,7 +68,7 @@ function validate(data) {
   assert.equal(paper.claim_direction, 'unresolved_company_notes_and_bills_correspondence');
   assert.equal(paper.date, '1733-09-30');
   assert.equal(paper.relation_to_doc_024, 'not established');
-  assert.match(paper.archival_locator, /ANOM C13 vol\.16:166/);
+  assert.match(paper.archival_locator, /ANOM C 13, vol\.16:166/);
   assert.equal(paper.liability_adjudicated, false);
   assert.equal(paper.payment_verified, false);
   // The C 13, vol.16:166 outgoing Council letter is not the separate
