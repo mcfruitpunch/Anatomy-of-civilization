@@ -958,5 +958,24 @@
       "ent-french-superior-council-la"
     ],
     "case": "retrocession1731"
+  },
+  {
+    "id": "doc-051",
+    "date": "1731-12-10",
+    "place": "New Orleans, Province of Louisiana",
+    "title": "Périer letter to the Comptroller General concerning Company notes and requested reimbursement of advances (catalogue abstract)",
+    "document_kind": "colonial_governor_financial_and_administrative_letter_archival_calendar_abstract",
+    "access_level": "museum_catalogue_description",
+    "reference": "Historic New Orleans Collection, Guide to French Louisiana Manuscripts, Surrey Calendar item 7200; 5 pages; New Orleans, 10 December 1731; AC C 13, 14:52 (updated citation ANOM C 13, 14:52). HNOC notice: https://surrey.hnoc.org/full_notice.php?id_document=7200.",
+    "established": "The HNOC Surrey Calendar describes a five-page letter dated 10 December 1731 from Périer in New Orleans to the Comptroller General. Its abstract says the letter discusses MacMahon's travel to France in the Company's interest, merchandise for foreign trade, retirement of notes, 'Indian presents', troops and tobacco cultivation, and that Périer asks reimbursement of money advanced to the Company and for the Natchez War. This records the catalogue's description of a request; it does not establish the amount, legal basis, recipient of any eventual payment, approval, or disbursement.",
+    "limitations": "The original five-page French letter at ANOM C 13, 14:52 has not been examined. The catalogue does not identify the amount or itemize the advances, establish the legal debtor, show whether the Comptroller General approved the request, or document a payment. Do not infer that the Crown assumed Company liabilities or that this letter implements the 24 February 1731 debt decree; no explicit cross-reference is given in the abstract. 'Indian presents' is the catalogue's colonial administrative wording, not testimony from any Indigenous nation. The Natchez War reference is a French official's fiscal framing, not a Natchez account; pair it with Natchez community-authored history and do not imply Natchez responsibility for the requested reimbursement.",
+    "sources": [
+      "src-hnoc-1731-perier-refund-letter"
+    ],
+    "entities": [
+      "ent-perier-governor",
+      "ent-compagnie-indes-france"
+    ],
+    "case": "retrocession1731"
   }
 ]
