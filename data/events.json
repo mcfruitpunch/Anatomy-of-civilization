@@ -1552,5 +1552,22 @@
     "sources": [
       "src-hnoc-1731-royal-memoir-perier-salmon"
     ]
+  },
+  {
+    "id": "evt-1731-12-10-perier-refund-request",
+    "date": "1731-12-10",
+    "date_role": "date_in_HNOC_archival_calendar_abstract",
+    "title": "HNOC catalogue describes Périer requesting reimbursement for advances to the Company and the Natchez War",
+    "summary": "HNOC Surrey Calendar item 7200 describes a five-page letter from Périer to the Comptroller General dated 10 December 1731, New Orleans, ANOM C 13, 14:52. The abstract says Périer asks reimbursement of money advanced to the Company and for the Natchez War, while also discussing retirement of notes, foreign-trade merchandise, 'Indian presents', troops and tobacco cultivation. Catalogue-only: original letter unread; amount, itemized advances, legal debtor, approval and payment are not established. No explicit link to the 24 February 1731 Company-debt decree is stated. The catalogue's Indigenous terminology and Natchez War framing are French administrative language, not Natchez or other Indigenous testimony.",
+    "case": "retrocession1731",
+    "entities": [
+      "ent-perier-governor",
+      "ent-compagnie-indes-france"
+    ],
+    "status": "unresolved",
+    "verification": "catalogue_only",
+    "sources": [
+      "src-hnoc-1731-perier-refund-letter"
+    ]
   }
 ]
