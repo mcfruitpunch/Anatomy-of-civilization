@@ -685,5 +685,23 @@
     ],
     "event": "evt-1731-05-22-royal-memoir",
     "case": "retrocession1731"
+  },
+  {
+    "id": "extract-026",
+    "title": "HNOC catalogue abstract for Périer's 10 December 1731 reimbursement request",
+    "date": "1731-12-10",
+    "date_role": "date_in_HNOC_archival_calendar_abstract_not_original_letter_examined",
+    "place": "New Orleans, Province of Louisiana",
+    "record_kind": "archival_calendar_abstract_of_governor_letter",
+    "reading_level": "archival_catalogue_abstract_not_original_text",
+    "language_original": "unknown_not_examined",
+    "paraphrase": "The Historic New Orleans Collection's Surrey Calendar item 7200 describes a five-page letter dated 10 December 1731 from Périer in New Orleans to the Comptroller General. The abstract lists MacMahon's travel to France in the Company's interest, merchandise for foreign trade, retirement of notes, 'Indian presents', troops and tobacco cultivation. It also says Périer asks reimbursement of money advanced to the Company and for the Natchez War. This is evidence of the catalogue's description of a reimbursement request, not proof of a legally adjudicated debt, approved claim, amount or payment. The archival locator is ANOM C 13, 14:52 (earlier AC C 13, 14:52).",
+    "reported_numbers": [],
+    "limitations": "The original five-page French letter has not been examined. The catalogue does not identify an amount, itemize advances, establish who was legally liable, or show approval or payment. It does not establish a connection to the 24 February 1731 Company-debt decree. The phrases 'Indian presents' and 'Natchez War' reflect a colonial administrative description, not Indigenous testimony or consent; Natchez community-authored histories and person-centered evidence remain necessary.",
+    "sources": [
+      "src-hnoc-1731-perier-refund-letter"
+    ],
+    "event": "evt-1731-12-10-perier-refund-request",
+    "case": "retrocession1731"
   }
 ]

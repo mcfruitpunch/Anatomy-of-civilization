@@ -64,7 +64,18 @@ function validate(data) {
   assert.equal(decree.claim_direction, 'company_creditor_rights_preserved_against_unnamed_provincial_debtors');
   assert.equal(decree.amount_reported.value, null);
   const paper = byId('claim-1733-company-notes-letter');
+  assert.equal(paper.document, 'doc-033');
   assert.equal(paper.claim_direction, 'unresolved_company_notes_and_bills_correspondence');
+  assert.equal(paper.date, '1733-09-30');
+  assert.equal(paper.relation_to_doc_024, 'not established');
+  assert.match(paper.archival_locator, /ANOM C 13, vol\.16:166/);
+  assert.equal(paper.liability_adjudicated, false);
+  assert.equal(paper.payment_verified, false);
+  // The C 13, vol.16:166 outgoing Council letter is not the separate
+  // C 13c, 1:318 reply about a proposed one-half reduction of Company debts.
+  assert.equal(reduction.document, 'doc-041');
+  assert.match(reduction.archival_locator, /ANOM C 13c, vol\.1, fol\.318/);
+  assert.notEqual(paper.archival_locator, reduction.archival_locator);
 
   const salmon = byId('claim-1734-company-house-advance-claims');
   assert.equal(salmon.document, 'doc-042');

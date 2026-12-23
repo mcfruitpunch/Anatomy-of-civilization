@@ -2066,5 +2066,16 @@
     "url": "https://surrey.hnoc.org/full_notice.php?id_document=6930",
     "locator": "Surrey Calendar item 6930; Marly, 22 May 1731; royal memoir addressed to Périer and Salmon; 19 pages; ANOM B 55:593 (earlier AC B 55:593); HNOC lists microfilm at the Library of Congress and Center for Louisiana Studies. Catalogue notice examined 22 December 2026; original 19 pages and microfilm frames not examined.",
     "reviewed": true
+  },
+  {
+    "id": "src-hnoc-1731-perier-refund-letter",
+    "type": "primary_archival_calendar_abstract",
+    "title": "Périer to the Comptroller General on Company notes, Indian presents and reimbursement of advances (HNOC item 7200)",
+    "author": "Périer (as catalogued by the Historic New Orleans Collection)",
+    "year": 1731,
+    "publisher": "Historic New Orleans Collection, A Guide to French Louisiana Manuscripts",
+    "url": "https://surrey.hnoc.org/full_notice.php?id_document=7200",
+    "locator": "Surrey Calendar item 7200; New Orleans, 10 December 1731; Périer to the Comptroller General; 5 pages; original citation AC, C 13, 14:52; updated citation ANOM, C 13, 14:52. HNOC notice directly examined 23 December 2026; original five-page letter not examined.",
+    "reviewed": true
   }
 ]
