@@ -1954,7 +1954,7 @@
     "year": null,
     "publisher": "BnF API et jeux de données",
     "url": "https://api.bnf.fr/fr/api-document-de-gallica",
-    "locator": "BnF official Gallica API documentation sections on pagination, precomputed page images, and OCR: Pagination service accepts an ARK; image service uses /ark:/.../[qualifier] with fN page selector and thumbnail/lowres/medres/highres qualifiers; OCR uses RequestDigitalElement with O=ARK, E=ALTO, Deb=page number. For the 1733 debt-arrêt item ARK ark:/12148/btv1b8602624n, these are documented request patterns only. Direct Pagination, IIIF manifest, highres page, and ALTO requests were attempted 13 Dec 2026 through the available web retrieval interface but returned interface-level inaccessible/internal errors; no HTTP status, page count, image, OCR, or document text was obtained. Do not treat these failures as evidence of archival absence or infer page numbers/page count. API documentation examined; target item not retrieved.",
+    "locator": "BnF official Gallica API documentation sections on pagination, precomputed page images, and OCR: Pagination service accepts an ARK; image service uses /ark:/.../[qualifier] with fN page selector and thumbnail/lowres/medres/highres qualifiers; OCR uses RequestDigitalElement with O=ARK, E=ALTO, Deb=page number. For the 1733 debt-arrêt item ARK ark:/12148/btv1b8602624n, these are documented request patterns only. Direct Pagination, IIIF manifest, highres page, and ALTO requests were attempted 13 Dec 2026 through the available web retrieval interface but returned interface-level inaccessible/internal errors; no HTTP status, page count, image, OCR, or document text was obtained. Do not treat these failures as evidence of archival absence or infer page numbers/page count. API documentation examined; target item not retrieved. On 24 Dec 2026, BnF's current Gallica help page was checked and states that a CAPTCHA was introduced from 18 Dec to protect service quality. This is a general access-policy change, not a diagnosis of the earlier ARK-specific failures and not evidence that the target item's API endpoint is blocked. The page recommends using the Gallica viewer/search guidance; BnF's contact page directs document-reference questions to SINDBAD and lists the Gallica team contact. No target OCR or image was retrieved in this run.",
     "reviewed": true
   },
   {
@@ -2076,6 +2076,17 @@
     "publisher": "Historic New Orleans Collection, A Guide to French Louisiana Manuscripts",
     "url": "https://surrey.hnoc.org/full_notice.php?id_document=7200",
     "locator": "Surrey Calendar item 7200; New Orleans, 10 December 1731; Périer to the Comptroller General; 5 pages; original citation AC, C 13, 14:52; updated citation ANOM, C 13, 14:52. HNOC notice directly examined 23 December 2026; original five-page letter not examined.",
+    "reviewed": true
+  },
+  {
+    "id": "src-bnf-gallica-access-guidance-2026-12-18",
+    "type": "institutional_access_guidance",
+    "title": "Gallica research and access guidance, including CAPTCHA notice",
+    "author": "Bibliothèque nationale de France",
+    "year": 2026,
+    "publisher": "Bibliothèque nationale de France, Gallica",
+    "url": "https://gallica.bnf.fr/accueil/fr/html/aide-a-la-recherche",
+    "locator": "Current help page checked 24 Dec 2026. It states that a CAPTCHA was introduced from 18 Dec to preserve service quality and strengthen security; it describes full-text/OCR search, format/access filters, page permalinks, page-image and PDF downloads where available. BnF contact page https://gallica.bnf.fr/accueil/fr/html/contact directs document-reference and factual questions to SINDBAD and provides the Gallica team contact. This is general retrieval guidance only; it does not establish that ARK btv1b8602624n was accessed, that its OCR exists, or that a CAPTCHA caused prior interface errors.",
     "reviewed": true
   }
 ]
