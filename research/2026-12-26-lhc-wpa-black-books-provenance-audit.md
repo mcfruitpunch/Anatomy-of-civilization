@@ -39,3 +39,22 @@ Do not infer that the target decree appears in Black Book 20 merely because the 
 The LHC guide notes that its records include the social, political and economic lives of free and enslaved Africans, Native peoples and European colonists. The Black Books' colonial-era summaries are not community testimony. Any account of Indigenous sovereignty, diplomacy or consequences must be paired with nation-specific and community-authored histories; records describing enslaved people as property must be paired with person-centered evidence, including petitions, court records and manumission materials. Colonial administrative categories do not establish consent.
 
 **Status:** institutional finding-aid provenance clarified; target Black Book PDF and 24 February decree remain unexamined. No legal liability, amount, settlement, payment, investor identity or beneficiary is added.
+
+## Independent UL Lafayette access-route check — 27 December 2026
+
+Two distinct institutional holdings at the University of Louisiana at Lafayette must not be conflated:
+
+- **Collection 329 — Colonial Louisiana Records Collection:** UL Lafayette's institutional notice dated 24 June 2022 describes nearly 1,300 reels of microfilm copied from repositories in Europe and North America and transferred to Dupré Library Special Collections from the Center for Louisiana Studies. The university's research guide describes its broad colonial-record scope. This is a real physical access route for checking colonial microfilm inventories, but the sources inspected do **not** map ANOM C 13c vol. 1 fols. 41 or 318 to a specific reel/frame, nor do they establish that either target is present on a particular reel.
+  - Collection overview: https://library.louisiana.edu/news-events/news/20220624/fun-fact-friday-special-collections
+  - Research guide: https://louisiana.libguides.com/liberal-arts-collections/history-geography-philosophy
+- **Collection 59 — Louisiana Colonial Records Collection:** the same institutional notice describes physical photocopies of correspondence, legal papers, and land and slave sales. This is distinct from COLL 329's microfilm. No inspected description identifies the 24 February 1731 debt arrêt or the HNOC C 13c folios in COLL 59; it is a separate discovery route, not a claim that the target is held there.
+  - Collection overview: https://library.louisiana.edu/news-events/news/20220624/fun-fact-friday-special-collections
+
+UL Lafayette's current Special Collections access page says services are open to the public; materials are non-circulating and consulted in the Jefferson Caffery Reading Room; appointments are strongly recommended; digitization requests can be submitted; staff do not conduct research for patrons unless affiliated with the university. This gives researchers a concrete request/consultation path, but does not guarantee that a particular item is available or can be reproduced:
+https://library.louisiana.edu/collections/
+
+**Directly examined:** institutional collection descriptions and access policy. **Not examined:** COLL 329 reel inventories, COLL 59 item-level inventory, any target reel/frame, C 13c manuscript image, WPA Black Book 20 PDF, or the February 1731 decree. The two HNOC fiscal letters remain catalogue leads only. Do not infer that either collection contains a target until staff/catalogue-level item identification confirms it.
+
+## Next action refined
+
+Request a reel-level inventory or staff confirmation for **ANOM C 13c, volume 1**, specifically folios 41 and 318, against UL Lafayette COLL 329 and its reel inventories; ask separately whether COLL 59 has any corresponding photocopy or related Superior Council/Company debt papers. If a reel/frame is identified, request an appointment or digitization quote. Keep this separate from the LHC WPA Black Book 20 request and the BnF/Columbia search for the two operative pages of the 24 February 1731 decree. The 1731 decree remains the highest-priority legal text; the C 13c items are corroborating correspondence, not substitutes for it.
