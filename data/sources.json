@@ -2088,5 +2088,38 @@
     "url": "https://gallica.bnf.fr/accueil/fr/html/aide-a-la-recherche",
     "locator": "Current help page checked 24 Dec 2026. It states that a CAPTCHA was introduced from 18 Dec to preserve service quality and strengthen security; it describes full-text/OCR search, format/access filters, page permalinks, page-image and PDF downloads where available. BnF contact page https://gallica.bnf.fr/accueil/fr/html/contact directs document-reference and factual questions to SINDBAD and provides the Gallica team contact. This is general retrieval guidance only; it does not establish that ARK btv1b8602624n was accessed, that its OCR exists, or that a CAPTCHA caused prior interface errors.",
     "reviewed": true
+  },
+  {
+    "id": "src-ul-lafayette-coll329-access-route-2026",
+    "type": "university_library_microfilm_collection_finding_guide",
+    "title": "University of Louisiana at Lafayette, Special Collections: Collection 329 — Colonial Louisiana Records Collection",
+    "author": "University of Louisiana at Lafayette, Edith Garland Dupré Library",
+    "year": null,
+    "publisher": "UL Lafayette Special Collections",
+    "url": "https://library.louisiana.edu/news-events/news/20220624/fun-fact-friday-special-collections",
+    "locator": "Institutional page dated 24 June 2022: Collection 329 comprises microfilmed colonial records copied from repositories in Europe and North America; nearly 1,300 reels; transferred from the Center for Louisiana Studies to Dupré Library Special Collections. This establishes a physical institutional access route, not the presence of any specific ANOM C 13c volume/folio on a particular reel. Separate UL Lafayette research guide describes COLL 329's geographic/archival scope; no reel inventory or target frames examined. Collection-level description only.",
+    "reviewed": true
+  },
+  {
+    "id": "src-ul-lafayette-coll59-access-route-2026",
+    "type": "university_library_archival_collection_finding_guide",
+    "title": "University of Louisiana at Lafayette, Special Collections: Collection 59 — Louisiana Colonial Records",
+    "author": "University of Louisiana at Lafayette, Edith Garland Dupré Library",
+    "year": null,
+    "publisher": "UL Lafayette Special Collections",
+    "url": "https://library.louisiana.edu/news-events/news/20220624/fun-fact-friday-special-collections",
+    "locator": "Institutional page dated 24 June 2022 describes COLL 59 as physical photocopies of correspondence, legal papers, and land and slave sales concerning mostly 18th–19th-century colonial Louisiana. This is a distinct collection from COLL 329 (microfilm). No evidence reviewed here identifies the 24 February 1731 debt arrêt or the HNOC C 13c folios in COLL 59; do not claim it contains either target.",
+    "reviewed": true
+  },
+  {
+    "id": "src-ul-lafayette-special-collections-access-services-2026",
+    "type": "university_library_access_policy",
+    "title": "UL Lafayette Special Collections — public access, appointments and digitization requests",
+    "author": "University of Louisiana at Lafayette, Edith Garland Dupré Library",
+    "year": null,
+    "publisher": "UL Lafayette Special Collections",
+    "url": "https://library.louisiana.edu/collections/",
+    "locator": "Current institutional collections page checked 27 Dec 2026: Special Collections services are open to the public; materials are non-circulating and consulted in the Jefferson Caffery Reading Room; appointments strongly recommended; requests for digitization may be submitted via the Digitization Request Form; staff do not conduct research for patrons unless affiliated with UL Lafayette. This establishes a practical request/consultation route, not item-level availability or a promise of reproduction.",
+    "reviewed": true
   }
 ]
