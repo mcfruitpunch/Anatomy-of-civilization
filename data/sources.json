@@ -2121,5 +2121,16 @@
     "url": "https://library.louisiana.edu/collections/",
     "locator": "Current institutional collections page checked 27 Dec 2026: Special Collections services are open to the public; materials are non-circulating and consulted in the Jefferson Caffery Reading Room; appointments strongly recommended; requests for digitization may be submitted via the Digitization Request Form; staff do not conduct research for patrons unless affiliated with UL Lafayette. This establishes a practical request/consultation route, not item-level availability or a promise of reproduction.",
     "reviewed": true
+  },
+  {
+    "id": "src-law-library-louisiana-llmc-access-2026",
+    "type": "institutional_access_guidance",
+    "title": "Law Library of Louisiana — LLMC Digital access and rare colonial legal materials",
+    "author": "Law Library of Louisiana",
+    "year": 2026,
+    "publisher": "Louisiana Supreme Court",
+    "url": "https://lawlibrary.lasc.org/resources/databases",
+    "locator": "Institutional database-access page checked 28 Dec 2026: LLMC Digital is described as containing rare legal and historical digitized materials, including rare documents dating to the French colonial period; access is limited to inside the Law Library building. The library's collections page separately describes rare Louisiana legal-history materials. This establishes a possible in-person discovery/access route only. Neither page identifies the 24 Feb 1731 Company-debt arrêt, its Columbia record 1505745, or a specific LLMC scan. No target item, page image, OCR, or text examined; do not claim the decree is held in LLMC.",
+    "reviewed": true
   }
 ]
