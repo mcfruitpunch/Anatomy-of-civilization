@@ -2121,5 +2121,38 @@
     "url": "https://library.louisiana.edu/collections/",
     "locator": "Current institutional collections page checked 27 Dec 2026: Special Collections services are open to the public; materials are non-circulating and consulted in the Jefferson Caffery Reading Room; appointments strongly recommended; requests for digitization may be submitted via the Digitization Request Form; staff do not conduct research for patrons unless affiliated with UL Lafayette. This establishes a practical request/consultation route, not item-level availability or a promise of reproduction.",
     "reviewed": true
+  },
+  {
+    "id": "src-archives-nationales-series-e-2007-guide",
+    "type": "institutional_archival_finding_aid",
+    "title": "Direction des Archives de France, 2007 guide to records concerning slavery and the French colonies — Archives nationales, Conseil du Roi (series E)",
+    "author": "Direction des Archives de France",
+    "year": 2007,
+    "publisher": "Direction des Archives de France; online reproduction in Esclavage aux Antilles archival guide",
+    "url": "https://esclavage-antilles.fr/archives/archives-nationales.html?territoire=Louisiane",
+    "locator": "Guide's 2007-derived description, section “Conseil du Roi,” checked 29 Dec 2026. It describes series E as holding minutes of Council of the King's arrêts; distinguishes simple finance arrêts (E* 1a–E* 1683/2b), chronological finance tables (E* 1683/22–431, described as giving parties and subject), and arrêts en commandement (E 1684–2661b). The guide warns that its cotes may have changed and does not identify which Archives nationales site holds each fonds. This is a finding-aid route, not identification of the 24 Feb 1731 decree's exact cote or proof of a surviving minute.",
+    "reviewed": true
+  },
+  {
+    "id": "src-archives-nationales-e-finance-digitization-2019",
+    "type": "official_archival_digitization_inventory",
+    "title": "Archives nationales, 2019 digitization campaign inventory: E//1683/22–196 chronological finance registers",
+    "author": "Archives nationales (France)",
+    "year": 2019,
+    "publisher": "Archives nationales",
+    "url": "https://s3.fr-par.scw.cloud/an-p0-bucket/an-public/files/Footer/Professionnels%20et%20partenaires/Collecter%20d%C3%A9crire%20conserver%20et%20num%C3%A9riser/DOC/tableau_general_numerisation_2003_2024_version_s%C3%A9rie_ML.pdf?VersionId=1755005800391171#page=33",
+    "locator": "Official Archives nationales digitization table, 2019 entry, PDF p. 33: E//1683/22–196, Conseil du Roi, “Répertoires chronologiques par quartiers des minutes d'arrêts rendus en finance (1649–1717),” with inventory reference FRAN_IR_055895. This digitized span ends in 1717 and therefore does not itself index the 24 Feb 1731 act. Do not conflate it with the broader E* series ranges described in older finding aids. Exact post-1717 minute/register location remains undetermined.",
+    "reviewed": true
+  },
+  {
+    "id": "src-archives-nationales-current-site-and-virtual-reading-room-guidance-2026",
+    "type": "official_archival_access_policy",
+    "title": "Archives nationales — organization of collections, virtual reading room and research/reproduction requests",
+    "author": "Archives nationales (France)",
+    "year": 2026,
+    "publisher": "Ministère de la Culture, Archives nationales",
+    "url": "https://www.archives-nationales.culture.gouv.fr/methodologie-de-recherche-en-salle-de-lecture-virtuelle",
+    "locator": "Official current methodology checked 29 Dec 2026. It states that archives prior to 1789 are held at the Paris site, subject to listed exceptions (notably private archives at Pierrefitte); the Virtual Reading Room searches inventories for both sites and supports research assistance, document reservation and reproduction requests. The current contact page says research/reproduction requests and reservations must be made through the Virtual Reading Room. This supports Paris as the presumptive site for pre-1789 series E / Marine A1 material, but does not identify the target act's series, cote or physical witness.",
+    "reviewed": true
   }
 ]
