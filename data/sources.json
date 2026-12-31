@@ -2122,4 +2122,16 @@
     "locator": "Current institutional collections page checked 27 Dec 2026: Special Collections services are open to the public; materials are non-circulating and consulted in the Jefferson Caffery Reading Room; appointments strongly recommended; requests for digitization may be submitted via the Digitization Request Form; staff do not conduct research for patrons unless affiliated with UL Lafayette. This establishes a practical request/consultation route, not item-level availability or a promise of reproduction.",
     "reviewed": true
   }
+  ,
+  {
+    "id": "src-archives-nationales-series-e-louis-xv-inventories-2025",
+    "type": "official_archival_research_instrument_catalogue",
+    "title": "Archives nationales, Catalogue des publications 2025: Conseil du roi, série E and Louis XV arrêts en commandement inventories",
+    "author": "Archives nationales (France)",
+    "year": 2025,
+    "publisher": "Ministère de la Culture, Archives nationales",
+    "url": "https://s3.fr-par.scw.cloud/an-p0-bucket/an-public/files/D%C3%A9couvrir/Publications/catalogue_publications_AN_2025_WEB.pdf",
+    "locator": "Official 2025 publications catalogue, printed/PDF p. 43, lines 1010–1036 in searchable text: lists Noël Valois, Conseil du roi. Série E, répertoire numérique (1983), described as giving precise chronological contents of each register; and Michel Antoine, Arrêts du Conseil du roi, règne de Louis XV, inventaire analytique des arrêts en commandement, tome III covering 1724–1736 (published 2003, three volumes). This is a bibliographic/research-instrument lead, not proof that the 24 Feb 1731 debt arrêt is indexed in either inventory, nor an exact cote. The tome III is an especially targeted index to consult if the act is an arrêt en commandement; Valois is the complementary series E register guide. Both require item-level verification.",
+    "reviewed": true
+  }
 ]
