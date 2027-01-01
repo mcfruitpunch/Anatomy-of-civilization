@@ -2121,8 +2121,7 @@
     "url": "https://library.louisiana.edu/collections/",
     "locator": "Current institutional collections page checked 27 Dec 2026: Special Collections services are open to the public; materials are non-circulating and consulted in the Jefferson Caffery Reading Room; appointments strongly recommended; requests for digitization may be submitted via the Digitization Request Form; staff do not conduct research for patrons unless affiliated with UL Lafayette. This establishes a practical request/consultation route, not item-level availability or a promise of reproduction.",
     "reviewed": true
-  }
-  ,
+  },
   {
     "id": "src-archives-nationales-series-e-louis-xv-inventories-2025",
     "type": "official_archival_research_instrument_catalogue",
@@ -2132,6 +2131,17 @@
     "publisher": "Ministère de la Culture, Archives nationales",
     "url": "https://s3.fr-par.scw.cloud/an-p0-bucket/an-public/files/D%C3%A9couvrir/Publications/catalogue_publications_AN_2025_WEB.pdf",
     "locator": "Official 2025 publications catalogue, printed/PDF p. 43, lines 1010–1036 in searchable text: lists Noël Valois, Conseil du roi. Série E, répertoire numérique (1983), described as giving precise chronological contents of each register; and Michel Antoine, Arrêts du Conseil du roi, règne de Louis XV, inventaire analytique des arrêts en commandement, tome III covering 1724–1736 (published 2003, three volumes). This is a bibliographic/research-instrument lead, not proof that the 24 Feb 1731 debt arrêt is indexed in either inventory, nor an exact cote. The tome III is an especially targeted index to consult if the act is an arrêt en commandement; Valois is the complementary series E register guide. Both require item-level verification.",
+    "reviewed": true
+  },
+  {
+    "id": "src-antoine-1968-2004-index-scope",
+    "type": "scholarly_archival_methodology_and_review",
+    "title": "Michel Antoine, Les arrêts du Conseil rendus au XVIIIe siècle pour le Département de la Marine (1723–1791); Jean-Pierre Bois, review of Antoine, Inventaire… tome III (1724–1736)",
+    "author": "Michel Antoine; review by Jean-Pierre Bois",
+    "year": "1968; 2004",
+    "publisher": "Outre-Mers. Revue d'histoire",
+    "url": "https://www.persee.fr/doc/outre_0300-9513_1968_num_55_200_1466; https://www.persee.fr/doc/outre_1631-0438_2004_num_91_344_4121_t1_0215_0000_2",
+    "locator": "Antoine 1968, vol. 55, no. 200, pp. 316–334, especially p. 316: distinguishes authentic original Council minutes, arrêts en commandement kept in departmental secretaries' collections, and simple arrêts whose minutes went to finance secretaries or Council-private clerks. Bois 2004, vol. 91, nos. 344–345, pp. 215–216: describes Antoine tome III (1724–1736) as an analytical inventory of arrêts en commandement; its first two volumes analyse original minutes in registers E 2052–E 2157 plus arrêts under other cotes in Colonies and Marine fonds; volume III is a detailed thematic, geographic and proper-name index. These are methodological scholarship/review, not an entry for the 24 Feb 1731 Louisiana debt arrêt. The target's procedural class and exact cote remain unresolved; do not treat the tome III title/date coverage as evidence the target appears there.",
     "reviewed": true
   }
 ]
